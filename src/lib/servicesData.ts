@@ -104,13 +104,13 @@ export const services: ServiceDef[] = [
     headlineAccent: "you already have",
     intro:
       "Landscape enhancements improve what is already there—beds, trees, shrubs, bed edging, decorative rock, and planting—without requiring a full-yard renovation.",
-    body: "Landscape enhancements in Florence, SC improve the planting you already have—beds, trees, shrubs, bed edging, decorative rock, and new plants—without tearing out a finished yard. We look at what is working, what is tired, and what the property needs from the street and from the house, then install the plant and bed work as one job. New lawns and tired turf are a separate service: turf renovation and installation.",
+    body: "Landscape enhancements in Florence, SC improve the planting you already have—beds, trees, shrubs, bed edging, decorative rock, and new plants—without tearing out a finished yard. We look at what is working, what is tired, and what the property needs from the street and from the house, then install the plant and bed work as one job.",
     benefits:
       "The result is a landscape that looks more complete and is easier to live with: stronger curb appeal, healthier plants in soil that can actually support them, and updates you can enjoy without the cost or disruption of a full-yard rebuild.",
     sections: [
       {
         title: "Flower beds and planting",
-        body: "We lay out and install beds, plants, and shrubs, with soil prep and mulch so new planting looks settled in from day one.",
+        body: "Flower bed installation lays out beds, plants, and shrubs, with soil prep and mulch so new planting looks settled in from day one.",
       },
       {
         title: "Bed edging",
@@ -118,7 +118,7 @@ export const services: ServiceDef[] = [
       },
       {
         title: "Trees and shrubs",
-        body: "New trees and shrubs are placed for scale, screening, and long-term health—not just for how they look on install day.",
+        body: "Tree landscaping and shrub planting place new trees and shrubs for scale, screening, and long-term health—not just for how they look on install day.",
       },
       {
         title: "Decorative rock",
@@ -127,6 +127,11 @@ export const services: ServiceDef[] = [
       {
         title: "Updates without a teardown",
         body: "Enhancements may include adding or replacing plants, trees, beds, edging, mulch, or rock without requiring a complete landscape renovation.",
+      },
+      {
+        title: "Sod installation",
+        body: "New lawns and tired turf are a separate job: lawn replacement and sod installation, not a planting update.",
+        href: "/services/sod-installation",
       },
     ],
     bullets: [
@@ -146,25 +151,25 @@ export const services: ServiceDef[] = [
     highlights: [SERVICE_HIGHLIGHTS.suppliers],
   },
   {
-    slug: "turf-renovation-installation",
+    slug: "sod-installation",
     legacyId: "turf-renovation",
-    name: "Turf Renovation and Installation",
-    navLabel: "Turf Renovation",
+    name: "Sod Installation",
+    navLabel: "Sod Installation",
     inNav: true,
     family: "construction",
     workCategory: "landscape-design",
     eyebrow: "Sod and lawn rebuilds",
-    headline: "New turf,",
+    headline: "New sod,",
     headlineAccent: "installed to last",
     intro:
-      "Turf renovation and installation is the lawn-build side of the work, including lawn replacement: evaluate the existing turf, correct the soil and grade, install sod, and check irrigation so the new lawn can establish.",
-    body: "Turf renovation and sod installation in Florence, SC is the lawn-build side of the landscape. Lawn replacement starts when the existing turf has to come out: we evaluate the soil, correct grade issues that keep grass from taking, then install sod so the new lawn has a fair start. Ongoing mowing and turf treatments after install are lawn maintenance and turf care, not this service.",
+      "Sod installation is the lawn-build side of the work, including lawn replacement: evaluate the existing lawn, correct the soil and grade, install sod, and check irrigation so the new lawn can establish.",
+    body: "Sod installation in Florence, SC is the lawn-build side of the landscape. Lawn replacement starts when the existing turf has to come out. We evaluate the soil, correct the grade, and loosen fill that builders packed hard. Then we lay sod that matches the light: centipede or Zoysia where oaks shade the yard, Bermuda where the lawn is in full sun. Seed on that clay, or on that packed soil, does not fix it. Mowing and treatments after install are separate services.",
     benefits:
       "A rebuilt lawn changes how the whole property looks and how it holds up in the Pee Dee heat. Even coverage, a grade that sheds water, and irrigation that can actually reach the turf mean you are not fighting bare spots and runoff after the crew leaves.",
     sections: [
       {
         title: "Sod installation",
-        body: "We prep the soil, set the grade, and install sod so the new lawn sits on a surface that can hold it. Irrigation is checked so the turf can take after install.",
+        body: "We prep the soil, set the grade, and lay the sod tight the same day. The new lawn is watered before we leave. For the first weeks it needs water often enough that the roots grab, and it needs feet kept off it. Irrigation is checked so the coverage actually reaches the turf. Under the oaks in West Florence, the grass in the shade cannot be the same grass sitting in the open sun.",
       },
       {
         title: "Lawn replacement",
@@ -174,6 +179,16 @@ export const services: ServiceDef[] = [
         title: "Establishment",
         body: "We leave watering and care instructions so the new turf has a fair start after we leave the site.",
       },
+      {
+        title: "Lawn maintenance",
+        body: "Mowing, edging, and cleanup once the new lawn is on a regular schedule.",
+        href: "/services/lawn-maintenance",
+      },
+      {
+        title: "Turf care",
+        body: "Fertilization and weed control once the sod is ready for a treatment plan.",
+        href: "/services/turf-care",
+      },
     ],
     bullets: [
       "Existing turf and soil evaluated before we recommend a variety.",
@@ -181,11 +196,11 @@ export const services: ServiceDef[] = [
       "Irrigation coverage checked and establishment instructions at handover.",
     ],
     tagline: "Sod and lawn rebuilds, installed correctly.",
-    ctaHeadline: "Need a new lawn or a turf rebuild?",
+    ctaHeadline: "Need sod installed?",
     ctaButton: "Request a free estimate",
-    metaTitle: "Turf Renovation and Installation in Florence, SC | Innovative Landscape Design",
+    metaTitle: "Sod Installation in Florence, SC | Innovative Landscape Design",
     metaDescription:
-      "Turf renovation, lawn replacement, and sod installation in Florence, SC. Soil prep, grading, sod, and irrigation checks from Innovative Landscape Design.",
+      "Sod installation and lawn replacement in Florence, SC. We fix the grade and packed soil, then lay centipede, Bermuda, or Zoysia sod that matches the light.",
     galleryImage: siteImages.coitSunroomLawn,
     galleryImageAlt: "A striped lawn after turf work, with planting beds and a white sunroom",
     icon: "landscaping",
@@ -230,7 +245,7 @@ export const services: ServiceDef[] = [
       },
       {
         title: "Fire features",
-        body: "Fire pits and masonry-style fire features built as part of the hardscape, including ClifRock options when that look is the right fit.",
+        body: "Fire pit installation and masonry-style fire features are built as part of the hardscape, including ClifRock options when that look is the right fit.",
       },
       {
         title: "Outdoor kitchens",
@@ -267,21 +282,32 @@ export const services: ServiceDef[] = [
     headlineAccent: "in the landscape",
     intro:
       "An outdoor kitchen is planned as part of the landscape—layout, foundation, structure, appliances, and the hardscape around it—so it works as a real gathering space, not an add-on.",
-    body: "An outdoor kitchen in Florence, SC is planned as part of the landscape—layout, foundation, structure, appliances, and the hardscape around it—so cooking and gathering actually work outside, not as an afterthought against the house.",
+    body: "Outdoor kitchen construction in Florence, SC is planned as part of the landscape. Layout, foundation, utilities, the counter and the grill, and the patio around them are one build. A grill on a cart is not this job. A counter in full sun is a kitchen you will not use in July, so the cover is part of the plan.",
     benefits:
-      "You get a gathering space you will use: cooking, seating, and traffic planned together, utilities run correctly, and surrounding patio and planting finished so the kitchen belongs in the yard.",
+      "You get a gathering space you will use: cooking, seating, and traffic planned together, gas, electric, and water run before the counter goes on, and the patio and planting finished so the kitchen belongs in the yard.",
     sections: [
       {
         title: "Layout and features",
-        body: "We plan cooking, seating, storage, and traffic so the kitchen fits how you actually use the yard.",
+        body: "We plan the grill, the counter, the seating, and how people walk through. Shade is part of that plan. The cover, or the shade from the house, is decided before the foundation is poured. We are a certified ClifRock installer when that masonry is the right build.",
       },
       {
-        title: "Foundation and structure",
-        body: "Site prep and foundation come first, then the kitchen structure, utilities, and finishes.",
+        title: "Foundation, utilities, and cover",
+        body: "Site prep and the foundation come first. Gas, electric, and water are run into the kitchen before the counter goes on, not fished in later. Then the structure, the cover, and the finishes.",
       },
       {
-        title: "Surrounding landscape",
-        body: "Patios, planting, lighting, and drainage around the kitchen are completed as part of the same outdoor living space.",
+        title: "Hardscapes",
+        body: "The patio around the kitchen is part of the same build, so the cooking area and the walking surface are planned together.",
+        href: "/services/hardscapes",
+      },
+      {
+        title: "Drainage and grading",
+        body: "Water is moved off the kitchen and the patio before the surface is set.",
+        href: "/services/drainage-grading",
+      },
+      {
+        title: "Landscape lighting",
+        body: "Lighting for the kitchen and the places you sit, so the space works after dark.",
+        href: "/service-category/landscape-lighting",
       },
     ],
     bullets: [
@@ -294,76 +320,13 @@ export const services: ServiceDef[] = [
     ctaButton: "Request a free estimate",
     metaTitle: "Outdoor Kitchens in Florence, SC | Innovative Landscape Design",
     metaDescription:
-      "Outdoor kitchen design and construction in Florence, SC. ClifRock certified installer for custom kitchens, fire features, and outdoor living.",
+      "Outdoor kitchen construction in Florence, SC: layout, utilities, cover, and the patio around the grill. ClifRock certified installer.",
     galleryImage: siteImages.services.hardscapesCover,
     galleryImageAlt: "Brick courtyard and sitting walls ready for outdoor living",
     aboutImage: projectImages.churchWalks,
     aboutImageAlt: "Herringbone paver walks and planting on a finished hardscape",
     icon: "kitchens",
     highlights: [SERVICE_HIGHLIGHTS.clifRock],
-  },
-  {
-    slug: "outdoor-lighting",
-    legacyId: "lighting",
-    name: "Landscape Lighting",
-    navLabel: "Landscape Lighting",
-    inNav: true,
-    family: "construction",
-    workCategory: "outdoor-lighting",
-    eyebrow: "CAST certified",
-    headline: "Landscape lighting in",
-    headlineAccent: "Florence",
-    intro:
-      "Landscape lighting is designed for how the property should look and feel after dark—architecture, plantings, walkways, trees, and outdoor living areas.",
-    body: "Landscape lighting in Florence, SC is outdoor lighting designed for how the property should look and feel after dark—architecture, trees, walkways, and outdoor living areas. We evaluate the site and place fixtures so the light shows the landscape instead of washing the windows.",
-    benefits:
-      "The property is safer to walk at night, easier to welcome guests, and more useful after sunset. Shorter days are when that matters. A permanent system is what you use after dark through the holidays, without the glare of generic flood lights.",
-    includesHeading: "Frequently asked questions",
-    sections: [
-      {
-        title: "What do you light along paths and at the entrance?",
-        body: "Fixtures along walks and at the entrance so residents and visitors can navigate the property after dark.",
-      },
-      {
-        title: "How do you light the house and trees?",
-        body: "Accent fixtures aimed at the architecture and canopy, so the light shows the structure instead of glaring in the windows.",
-      },
-      {
-        title: "Do you light patios and gathering areas?",
-        body: "Lighting for patios, kitchens, and the places you sit, so the landscape is usable at night.",
-      },
-      {
-        title: "How are the fixtures wired and aimed?",
-        body: "The fixtures go in as one system. After they are installed, we aim them so the light falls on the architecture, trees, and walks instead of washing the windows.",
-      },
-      {
-        title: "Where do you install landscape lighting?",
-        body: "We install landscape lighting in Florence, Quinby, Effingham, Timmonsville, Darlington, and Lake City.",
-      },
-      {
-        title: "Why is fall a good time to install landscape lighting?",
-        body: "The days get shorter, and the yard is used after dark. Installing in the fall puts a permanent system in place for evenings and gatherings through the holidays.",
-      },
-    ],
-    bullets: [
-      "Certified CAST Landscape Lighting installer.",
-      "Path lights, uplighting, and patio lighting planned as one system.",
-      "Wiring, transformer, and controls installed, then fixtures aimed.",
-    ],
-    tagline: "Professional-grade lighting, aimed correctly.",
-    ctaHeadline: "Want your landscape to work after dark?",
-    ctaButton: "Request a free estimate",
-    metaTitle: "Landscape Lighting in Florence, SC | Innovative Landscape Design",
-    metaDescription:
-      "CAST certified landscape lighting in Florence, SC. Fixture design, wiring, and aiming for architecture, walkways, trees, and outdoor living.",
-    galleryImage: siteImages.services.lightingHero,
-    galleryImageAlt: "A brick home at night with landscape lighting on the lawn, entry, and trees",
-    heroImage: siteImages.services.lightingHero,
-    heroImageAlt: "A brick home at night with landscape lighting on the lawn, entry, and trees",
-    aboutImage: siteImages.services.lightingNight,
-    aboutImageAlt: "Uplighted trees and a lit water feature in a courtyard after dark",
-    icon: "lighting",
-    highlights: [SERVICE_HIGHLIGHTS.castLighting],
   },
   {
     slug: "water-features",
@@ -378,7 +341,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "and streams",
     intro:
       "A water feature is sized and sited for the yard, then built as stone, plumbing, and planting together—so it looks settled in and keeps circulating.",
-    body: "Water features in Florence, SC—waterfalls, ponds, and streams—are sized and sited for the yard, then built as stone, plumbing, and planting together. We plan type, size, and location, excavate, install the basin and circulation, and finish the surrounding landscape so the feature looks settled in.",
+    body: "Water features in Florence, SC cover outdoor water feature design, waterfall installation, and pond installation. We size and site the feature for the yard, then build it as stone, plumbing, and planting together so it looks settled in and keeps circulating.",
     benefits:
       "Moving water cools a sitting area, masks street noise, and gives the landscape a focal point you can hear from the house. Built as one system, it keeps circulating instead of turning into a maintenance headache.",
     sections: [
@@ -412,60 +375,6 @@ export const services: ServiceDef[] = [
     highlights: [SERVICE_HIGHLIGHTS.clifRock],
   },
   {
-    slug: "irrigation",
-    legacyId: "irrigation",
-    name: "Irrigation and Water Management",
-    navLabel: "Irrigation",
-    inNav: true,
-    family: "construction",
-    workCategory: "irrigation",
-    eyebrow: "Water management",
-    headline: "Sprinklers, drip,",
-    headlineAccent: "and smart control",
-    intro:
-      "Irrigation and water management is designed around watering needs, the water source, and the landscape—then installed, tested, and programmed so coverage is even and water is not wasted.",
-    body: "Irrigation and water management in Florence, SC is designed around the landscape, the water source, and how the property actually dries out in summer. We install new sprinkler systems and handle irrigation system repair and maintenance, including heads, valves, piping, drip, and controllers, then test coverage so turf and planting get water without wasting it.",
-    benefits:
-      "Even coverage keeps new planting and turf alive through heat, protects the investment in the landscape, and cuts down on dry spots, runoff, and overwatering. A system matched to the site is easier to live with than a one-zone timer fighting the whole yard.",
-    sections: [
-      {
-        title: "New systems",
-        body: "Sprinkler system installation starts with the landscape and the water source. We install the system and test coverage before we leave.",
-      },
-      {
-        title: "Heads, valves, piping, and drip",
-        body: "Spray, rotor, and drip as the planting requires—not one head type for the whole property.",
-      },
-      {
-        title: "Smart controllers",
-        body: "Smart controllers sized to the client, with remote schedule control and the ability for us to help manage settings after install. Many jobs use Orbit B-hyve with weather-based adjustment.",
-      },
-      {
-        title: "Repair and maintenance",
-        body: "Irrigation system repair and maintenance covers heads, valves, leaks, and controllers on a system that is already in the ground. We find the fault, repair it, and test coverage so the yard is watering evenly again.",
-      },
-    ],
-    bullets: [
-      "Systems designed for the landscape and the water source.",
-      "Heads, valves, piping, drip, and controllers installed and tested.",
-      "Smart controllers for remote schedules and easier ongoing help.",
-    ],
-    tagline: "Water where the landscape needs it.",
-    ctaHeadline: "Want watering that matches the landscape?",
-    ctaButton: "Request a free estimate",
-    metaTitle: "Irrigation and Water Management in Florence, SC | Innovative Landscape Design",
-    metaDescription:
-      "Irrigation and water management in Florence, SC. Sprinkler installation, drip, smart controllers, and irrigation system repair from Innovative Landscape Design.",
-    galleryImage: siteImages.coitDripUrn,
-    galleryImageAlt: "Drip irrigation in a stone planter with pots and seasonal plantings",
-    heroImage: siteImages.coitDripUrn,
-    heroImageAlt: "Drip irrigation in a stone planter with pots and seasonal plantings",
-    aboutImage: siteImages.coitDripUrn,
-    aboutImageAlt: "Drip lines watering new plantings in a raised stone bed",
-    icon: "irrigation",
-    highlights: [SERVICE_HIGHLIGHTS.smartIrrigation],
-  },
-  {
     slug: "drainage-grading",
     legacyId: "drainage",
     name: "Drainage & Grading",
@@ -488,7 +397,7 @@ export const services: ServiceDef[] = [
       },
       {
         title: "Grading",
-        body: "Regrade areas where the soil itself is the problem, so water sheds the way it should.",
+        body: "Yard grading corrects areas where the soil itself is the problem, so water sheds the way it should.",
       },
       {
         title: "Drainage systems",
@@ -538,11 +447,6 @@ export const services: ServiceDef[] = [
         href: "/services/turf-care",
       },
       {
-        title: "Garden maintenance services",
-        body: "Ornamental beds, plant health, and ongoing garden care—kept on the same plan as the lawn.",
-        href: "/services/garden-maintenance",
-      },
-      {
         title: "Mulch and pine straw",
         body: "Bed refresh with mulch or pine straw, edges redefined, and surrounding lawn and hardscape cleaned.",
         href: "/services/mulch-and-pine-straw",
@@ -561,6 +465,11 @@ export const services: ServiceDef[] = [
         title: "Seasonal color and enhancements",
         body: "Annuals and rotating color displays when you want beds to change with the season.",
         href: "/services/seasonal-color",
+      },
+      {
+        title: "Lawn care services",
+        body: "Mowing, fertilization, cleanup, mulch, shrub trimming, and seasonal color can each be booked on their own.",
+        href: "/service-category/lawn-care-services",
       },
     ],
     bullets: [
@@ -593,13 +502,13 @@ export const services: ServiceDef[] = [
     headlineAccent: "and blow",
     intro:
       "Lawn maintenance is turf-only care: mow at the right height, edge beds and hard surfaces, trim what the mower cannot reach, and blow paved areas after each visit.",
-    body: "Lawn maintenance in Florence, SC is turf-only care: we mow at the height the grass needs, edge beds and hard surfaces, trim what the mower cannot reach, and blow paved areas after each visit.",
+    body: "Lawn maintenance in Florence, SC is turf-only care: we mow at the height the grass needs, edge beds and hard surfaces, trim what the mower cannot reach, and blow paved areas after each visit. Centipede, Bermuda, and Zoysia are not cut at the same height.",
     benefits:
       "A consistent mow-and-edge schedule keeps the property looking finished from the street, protects turf health, and makes the rest of the landscape read as cared-for. Height and frequency follow the season so the lawn is not scalped in summer or left ragged between visits.",
     sections: [
       {
         title: "Mowing, edging, and trimming",
-        body: "Turf is cut at the height the grass needs, with clean edges and trim work on the spots a mower cannot reach.",
+        body: "Centipede stays taller through a Florence summer so the lawn does not scalp and burn. Bermuda can be cut shorter. Zoysia sits between them. We mow at that height, edge the beds and the hard surfaces, and trim what the mower cannot reach.",
       },
       {
         title: "Cleanup after each visit",
@@ -621,7 +530,7 @@ export const services: ServiceDef[] = [
     ctaButton: "Request a free estimate",
     metaTitle: "Lawn Maintenance Services in Florence, SC | Innovative Landscape Design",
     metaDescription:
-      "Lawn maintenance in Florence, SC: mowing, edging, trimming, and blowing for homes and commercial properties. Elite Turf applications available.",
+      "Lawn maintenance in Florence, SC: mowing at the right height for centipede, Bermuda, and Zoysia, plus edging, trimming, and blowing.",
     galleryImage: siteImages.coitSunroomLawn,
     galleryImageAlt: "Striped lawn after professional mowing in Florence, SC",
     aboutImage: siteImages.coitSunroomLawn,
@@ -659,6 +568,11 @@ export const services: ServiceDef[] = [
       {
         title: "Season changeover",
         body: "The goal is a property that is ready for the next season—not leftover piles and overgrown beds.",
+      },
+      {
+        title: "Lawn maintenance",
+        body: "Weekly mowing is a separate schedule. This visit is the spring or fall cleanup, not a substitute for that route.",
+        href: "/services/lawn-maintenance",
       },
     ],
     bullets: [
@@ -723,53 +637,6 @@ export const services: ServiceDef[] = [
     highlights: [SERVICE_HIGHLIGHTS.suppliers],
   },
   {
-    slug: "garden-maintenance",
-    legacyId: "garden-maintenance",
-    name: "Garden Maintenance Services",
-    navLabel: "Garden Maintenance",
-    inNav: false,
-    family: "maintenance",
-    workCategory: "landscape-design",
-    eyebrow: "Beds and ornamentals",
-    headline: "Keep beds, shrubs,",
-    headlineAccent: "and gardens healthy",
-    intro:
-      "Garden maintenance services are ongoing care of ornamental landscape and garden areas: weeding, bed cleanup, plant health, and the look of the planted beds between larger visits.",
-    body: "Garden maintenance in Florence, SC is ongoing care of ornamental beds: weeding, deadheading, bed cleanup, and attention to plant health so the planted landscape stays in shape between larger visits.",
-    benefits:
-      "Regular bed care keeps weeds from taking over, plants performing, and the ornamental side of the property looking as finished as the lawn. It is the difference between a landscape that holds the design and one that slowly grows out of it.",
-    sections: [
-      {
-        title: "Beds, weeds, and cleanup",
-        body: "Weeding, deadheading, and bed cleanup keep ornamental areas looking tended between seasonal visits.",
-      },
-      {
-        title: "Plant health",
-        body: "We watch how ornamentals are performing and flag issues before a bed gets away from you.",
-      },
-      {
-        title: "Mulch, pine straw, and pruning",
-        body: "Those jobs can ride with garden maintenance or stand alone. See mulch and pine straw, and pruning and cleanup, when you want them as their own service.",
-        href: "/services/mulch-and-pine-straw",
-      },
-    ],
-    bullets: [
-      "Weeding, bed cleanup, and plant health on a regular cadence.",
-      "Focused on ornamentals—not a substitute for mowing.",
-      "Mulch, pine straw, and pruning available with the plan or as their own services.",
-    ],
-    tagline: "Ornamental beds that stay in shape.",
-    ctaHeadline: "Need the beds and shrubs looked after?",
-    ctaButton: "Request a free estimate",
-    metaTitle: "Garden Maintenance Services in Florence, SC | Innovative Landscape Design",
-    metaDescription:
-      "Garden maintenance in Florence, SC: pruning, weeding, bed care, mulch, and pine straw for ornamental landscapes on homes and commercial properties.",
-    galleryImage: siteImages.coitFlagstoneGarden,
-    galleryImageAlt: "A flagstone garden path through hostas, silver foliage, and flowering beds",
-    icon: "garden",
-    highlights: [SERVICE_HIGHLIGHTS.suppliers],
-  },
-  {
     slug: "turf-care",
     legacyId: "turf-care",
     name: "Turf Care",
@@ -788,7 +655,7 @@ export const services: ServiceDef[] = [
     sections: [
       {
         title: "Fertilization",
-        body: "A feeding schedule matched to the turf and the season, not a one-size bag from the store.",
+        body: "Centipede wants a light feed. A heavy summer application in this heat burns more centipede than it helps. Bermuda takes more nitrogen, and it wants that feed earlier in the season. Zoysia sits between them. The schedule matches the grass, not a one-size bag.",
       },
       {
         title: "Weed control",
@@ -798,6 +665,16 @@ export const services: ServiceDef[] = [
         title: "With lawn maintenance",
         body: "Turf care can sit on its own or run alongside a mowing schedule. See lawn maintenance services when you also need mow, edge, trim, and blow.",
         href: "/services/lawn-maintenance",
+      },
+      {
+        title: "Sod installation",
+        body: "A lawn that has to be replaced, rather than treated, is sod installation and lawn replacement.",
+        href: "/services/sod-installation",
+      },
+      {
+        title: "Total landscape maintenance",
+        body: "Turf care can also sit inside one plan for the whole property.",
+        href: "/services/total-landscape-maintenance",
       },
     ],
     bullets: [
@@ -810,7 +687,7 @@ export const services: ServiceDef[] = [
     ctaButton: "Request a free estimate",
     metaTitle: "Turf Care in Florence, SC | Innovative Landscape Design",
     metaDescription:
-      "Turf care in Florence, SC: fertilization, weed control, and lawn applications through Elite Turf. Pair with lawn maintenance from Innovative Landscape Design.",
+      "Turf care in Florence, SC: fertilization and weed control for centipede, Bermuda, and Zoysia, through Elite Turf.",
     galleryImage: siteImages.coitLawnHero,
     galleryImageAlt: "A healthy striped lawn with planting beds and a crepe myrtle",
     icon: "lawn",
@@ -829,7 +706,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "clean edges",
     intro:
       "Mulch and pine straw is a defined bed-refresh: measure, clean, redefine edges, install the material, and clean the surrounding lawn and hardscape.",
-    body: "Mulch and pine straw in Florence, SC is a bed-refresh: we measure, clean, redefine edges, install the material, and clean the surrounding lawn and hardscape. You can buy it as its own visit or include it in a garden or total-maintenance plan.",
+    body: "Mulch and pine straw in Florence, SC is a bed-refresh: we measure, clean, redefine edges, install the material, and clean the surrounding lawn and hardscape. You can buy it as its own visit or include it in a plan for the whole property.",
     benefits:
       "Fresh material holds moisture, keeps weeds down, and makes beds look finished from the street. Clean edges and a tidy install are often the fastest way to make a property look cared-for without a full planting overhaul.",
     sections: [
@@ -844,6 +721,11 @@ export const services: ServiceDef[] = [
       {
         title: "Edges and cleanup",
         body: "Edges are redefined when needed, and surrounding lawn and hardscape are cleaned so the property looks finished.",
+      },
+      {
+        title: "Total landscape maintenance",
+        body: "The same bed refresh can be part of one plan for the whole property instead of a one-time visit.",
+        href: "/services/total-landscape-maintenance",
       },
     ],
     bullets: [
@@ -910,6 +792,112 @@ export const services: ServiceDef[] = [
     heroImage: siteImages.coitPorchOverview,
     heroImageAlt: "A maintained garden and lawn seen from the porch, with shrubs kept in scale",
     icon: "garden",
+  },
+  {
+    slug: "commercial-landscape-maintenance",
+    legacyId: "commercial-landscape-maintenance",
+    name: "Commercial Landscape Maintenance",
+    navLabel: "Commercial Landscape Maintenance",
+    inNav: false,
+    family: "maintenance",
+    workCategory: "commercial-landscape-maintenance",
+    eyebrow: "Businesses and HOAs",
+    headline: "Lawn care for",
+    headlineAccent: "the property",
+    intro:
+      "Commercial landscape maintenance is scheduled lawn care for businesses, HOAs, and other managed sites: mow, edge, trim, and blow on a frequency the property can keep.",
+    body: "Commercial landscape maintenance in Florence, SC is commercial lawn maintenance for businesses, HOAs, and other managed sites. We mow, edge, trim, and blow on a schedule built around access and how the property is seen from the street, so the turf looks finished for customers, tenants, and the board.",
+    benefits:
+      "A property that stays presentable between board meetings and business hours, without a homeowner mowing schedule forced onto a parking lot or an entrance. Bed care, seasonal cleanup, and color can be added as their own services when the site needs more than the lawn.",
+    sections: [
+      {
+        title: "Mowing and edging",
+        body: "Turf is cut at the height the grass needs, with edges along walks, curbs, and beds so the lawn reads as finished from the street.",
+      },
+      {
+        title: "Trim and cleanup",
+        body: "We trim what the mower cannot reach and blow walks, drives, and other paved areas before we leave the site.",
+      },
+      {
+        title: "A schedule the site can keep",
+        body: "Frequency follows the season and the property: access, occupied hours, and how often the entrance has to look sharp.",
+      },
+      {
+        title: "Commercial landscaping",
+        body: "The build for the entrance, the beds, and the sight lines when the property needs more than a mowing schedule.",
+        href: "/services/commercial-landscaping",
+      },
+    ],
+    bullets: [
+      "Commercial lawn maintenance on a set schedule.",
+      "Mow, edge, trim, and blow for businesses and HOAs.",
+      "Scoped around access and how the property operates.",
+    ],
+    tagline: "Scheduled lawn care for businesses and HOAs.",
+    ctaHeadline: "Need commercial lawn maintenance?",
+    ctaButton: "Request a free estimate",
+    metaTitle: "Commercial Landscape Maintenance in Florence, SC | Innovative Landscape Design",
+    metaDescription:
+      "Commercial landscape maintenance in Florence, SC: scheduled mowing, edging, trimming, and blowing for businesses, HOAs, and managed properties.",
+    galleryImage: projectImages.churchCommercialAerial,
+    galleryImageAlt: "Overhead view of maintained church grounds with curved walks and lawn panels",
+    aboutImage: projectImages.churchCourtyard,
+    aboutImageAlt: "A maintained church lawn and curved walk",
+    heroImage: projectImages.churchCommercialAerial,
+    heroImageAlt: "Overhead view of maintained church grounds with curved walks and lawn panels",
+    icon: "lawn",
+    highlights: [SERVICE_HIGHLIGHTS.eliteTurf],
+  },
+  {
+    slug: "commercial-landscaping",
+    legacyId: "commercial-landscaping",
+    name: "Commercial Landscaping",
+    navLabel: "Commercial Landscaping",
+    inNav: false,
+    family: "construction",
+    workCategory: "commercial-landscaping",
+    eyebrow: "Businesses, churches, and HOAs",
+    headline: "An entrance that",
+    headlineAccent: "has to look finished",
+    intro:
+      "Commercial landscaping is the build and the care for a business, a church, or an HOA, planned around parking, sight lines, and an entrance that has to look right on a Monday morning.",
+    body: "Commercial landscaping in Florence, SC is the build and the care for a business, a church, or an HOA. The plan accounts for parking, sight lines, and the fact that the entrance has to look right when people arrive, not only on the day the crew leaves.",
+    benefits:
+      "The work happens around customers and tenants. Beds at a corner stay low enough for drivers to see, and the plants are chosen for heat off the asphalt. A maintenance rhythm is set with the build, so the property manager is not calling every time a shrub covers a window.",
+    sections: [
+      {
+        title: "How a commercial site is different",
+        body: "Irrigation cannot run at noon across a front walk. Corner beds stay low for sight lines, and the planting has to take the heat of a parking lot.",
+      },
+      {
+        title: "Keeping it looking kept",
+        body: "A one-day install with no plan for the next month looks rough fast. Trash, weeds, and a dead row of shrubs at the sign are what people notice, so the upkeep is part of the job.",
+      },
+      {
+        title: "Commercial landscape maintenance",
+        body: "Scheduled mowing, edging, trimming, and blowing for a business, church, or HOA after the entrance is built.",
+        href: "/services/commercial-landscape-maintenance",
+      },
+    ],
+    bullets: [
+      "Build and care for businesses, churches, and HOAs.",
+      "Planting and layout planned around parking, walks, and sight lines.",
+      "A maintenance rhythm set with the install.",
+    ],
+    tagline: "Commercial landscaping for an entrance that stays finished.",
+    ctaHeadline: "Need the entrance to match the business?",
+    ctaButton: "Request a free estimate",
+    metaTitle: "Commercial Landscaping in Florence, SC | Innovative Landscape Design",
+    metaDescription:
+      "Commercial landscaping in Florence, SC for businesses, churches, and HOAs: planting, sight lines, and care that keeps the entrance finished.",
+    galleryImage: projectImages.manorPatio,
+    galleryImageAlt: "A commercial patio and planting at The Manor in Florence",
+    aboutImage: projectImages.manorPuttingGarden,
+    aboutImageAlt: "Maintained commercial grounds and garden beds at The Manor",
+    heroImage: projectImages.churchCommercialAerial,
+    heroImageAlt: "Overhead view of maintained commercial grounds with curved walks and lawn",
+    icon: "landscaping",
+    highlights: [SERVICE_HIGHLIGHTS.suppliers],
   },
 ];
 

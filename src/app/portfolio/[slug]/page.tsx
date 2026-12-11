@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { CtaSection } from "@/app/components/CtaSection";
 import { PageHero } from "@/app/components/PageHero";
 import { ProjectMosaic } from "@/app/components/ProjectMosaic";
+import { categoryPath, getCategoryBySlug } from "@/lib/categories";
 import { getProjectBySlug, getProjectCover, getProjectPageHero, getProjects } from "@/lib/loadProjects";
 import { socialTags } from "@/lib/seo";
 import { PRIMARY_STATE_ABBR } from "@/lib/siteConstants";
@@ -42,9 +43,13 @@ export async function generateMetadata({ params }: PortfolioSlugProps): Promise<
 function ProjectPage({ item }: { item: WorkItem }) {
   const hero = getProjectPageHero(item);
   const photos = item.photos;
-  const services = item.serviceSlugs
-    .map((slug) => getServiceBySlug(slug))
-    .filter((service): service is NonNullable<typeof service> => Boolean(service));
+  const services = item.serviceSlugs.flatMap((slug) => {
+    const service = getServiceBySlug(slug);
+    if (service) return [{ slug: service.slug, name: service.name, href: `/services/${service.slug}` }];
+    const category = getCategoryBySlug(slug);
+    if (category) return [{ slug: category.slug, name: category.name, href: categoryPath(category.slug) }];
+    return [];
+  });
   const location = item.city ? `${item.city}, ${PRIMARY_STATE_ABBR}` : item.placeLabel;
 
   return (
@@ -79,7 +84,7 @@ function ProjectPage({ item }: { item: WorkItem }) {
                     {services.map((service, index) => (
                       <span key={service.slug}>
                         {index > 0 ? ", " : ""}
-                        <Link href={`/services/${service.slug}`}>{service.name}</Link>
+                        <Link href={service.href}>{service.name}</Link>
                       </span>
                     ))}
                   </dd>

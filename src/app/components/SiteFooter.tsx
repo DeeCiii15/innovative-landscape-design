@@ -1,25 +1,20 @@
 import Image from "next/image";
 import Link from "next/link";
+import { categories, categoryPath } from "@/lib/categories";
 import { siteConfig } from "@/lib/siteConfig";
-import {
-  COMMERCIAL_LANDSCAPE_PATH,
-  COMMERCIAL_PROPERTY_MAINTENANCE_PATH,
-  RESIDENTIAL_LANDSCAPE_PATH,
-  RESIDENTIAL_LAWN_CARE_PATH,
-} from "@/lib/audienceHubs";
 import { CAREERS_PATH, WORK_PATH } from "@/lib/siteConstants";
 
 const phoneDigits = siteConfig.phone.replace(/\D/g, "");
 
 const footerLinks = [
   { href: "/#about", label: "About" },
-  { href: RESIDENTIAL_LANDSCAPE_PATH, label: "Residential Landscape Services" },
-  { href: RESIDENTIAL_LAWN_CARE_PATH, label: "Lawn Care Services" },
-  { href: COMMERCIAL_LANDSCAPE_PATH, label: "Commercial Landscape Services" },
-  { href: COMMERCIAL_PROPERTY_MAINTENANCE_PATH, label: "Property Maintenance Services" },
+  ...categories.map((category) => ({
+    href: categoryPath(category.slug),
+    label: category.name,
+  })),
   { href: WORK_PATH, label: "Portfolio" },
   { href: CAREERS_PATH, label: "Careers" },
-] as const;
+];
 
 function InstagramIcon() {
   return (

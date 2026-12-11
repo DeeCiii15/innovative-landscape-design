@@ -11,6 +11,7 @@
 import { spawnSync } from "node:child_process";
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import path from "node:path";
+import { getCategoryBySlug } from "./categories";
 import { isServiceSlug, services } from "./servicesData";
 import { projectImages, siteImages } from "./siteImages";
 import type { WorkItem } from "./workData";
@@ -123,6 +124,14 @@ function listImageFiles(dir: string): string[] {
     .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 }
 
+function isProjectTag(slug: string): boolean {
+  return isServiceSlug(slug) || Boolean(getCategoryBySlug(slug));
+}
+
+function projectTagName(slug: string): string | undefined {
+  return services.find((service) => service.slug === slug)?.name ?? getCategoryBySlug(slug)?.name;
+}
+
 function parseServiceCovers(
   value: unknown,
   serviceSlugs: string[],
@@ -134,7 +143,7 @@ function parseServiceCovers(
   }
   const covers: Record<string, string> = {};
   for (const [slug, file] of Object.entries(value)) {
-    if (!isServiceSlug(slug) || !serviceSlugs.includes(slug)) {
+    if (!isProjectTag(slug) || !serviceSlugs.includes(slug)) {
       throw new Error(`Invalid project.json in ${folder}: serviceCovers key "${slug}" must be one of serviceSlugs`);
     }
     const name = asString(file);
@@ -165,7 +174,7 @@ function parseProjectJson(raw: unknown, folder: string): ProjectJson {
     throw new Error(`Invalid project.json in ${folder}: serviceSlugs must list at least one service`);
   }
 
-  const unknownSlugs = serviceSlugs.filter((slug) => !isServiceSlug(slug));
+  const unknownSlugs = serviceSlugs.filter((slug) => !isProjectTag(slug));
   if (unknownSlugs.length > 0) {
     throw new Error(`Invalid project.json in ${folder}: unknown serviceSlugs (${unknownSlugs.join(", ")})`);
   }
@@ -176,7 +185,7 @@ function parseProjectJson(raw: unknown, folder: string): ProjectJson {
   if (slug !== folder) {
     throw new Error(`Invalid project.json in ${folder}: slug "${slug}" must match the folder name "${folder}"`);
   }
-  if (isServiceSlug(slug)) {
+  if (isProjectTag(slug)) {
     throw new Error(`Invalid project.json in ${folder}: slug "${slug}" collides with a service page`);
   }
 
@@ -187,7 +196,7 @@ function parseProjectJson(raw: unknown, folder: string): ProjectJson {
         if (!file) throw new Error(`Invalid project.json in ${folder}: photos[${index}].file is required`);
         const photoSlugs = asStringArray(photo.serviceSlugs);
         if (photoSlugs) {
-          const bad = photoSlugs.filter((item) => !isServiceSlug(item));
+          const bad = photoSlugs.filter((item) => !isProjectTag(item));
           if (bad.length > 0) {
             throw new Error(`Invalid project.json in ${folder}: photos[${index}] has unknown serviceSlugs (${bad.join(", ")})`);
           }
@@ -288,8 +297,8 @@ function loadProjectFolder(folder: string): WorkItem {
     throw new Error(`Invalid project.json in ${folder}: featuredServiceSlug must be one of serviceSlugs`);
   }
 
-  const featuredService = services.find((service) => service.slug === featuredServiceSlug);
-  const firstService = services.find((service) => service.slug === json.serviceSlugs[0]);
+  const featuredName = projectTagName(featuredServiceSlug);
+  const firstName = projectTagName(json.serviceSlugs[0]);
 
   return {
     slug: json.slug ?? folder,
@@ -315,8 +324,8 @@ function loadProjectFolder(folder: string): WorkItem {
       serviceSlugs: json.serviceSlugs,
     },
     locationLabel: placeLabel,
-    type: featuredService?.name ?? firstService?.name ?? "Landscape",
-    serviceName: featuredService?.name ?? firstService?.name ?? "Landscape",
+    type: featuredName ?? firstName ?? "Landscape",
+    serviceName: featuredName ?? firstName ?? "Landscape",
   };
 }
 

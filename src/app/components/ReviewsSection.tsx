@@ -210,7 +210,7 @@ export function ReviewsSection() {
       <div className="reviews__window">
         <div className="container-main">
           <Reveal className="reviews__head">
-            <h2 className="heading-section reviews__title">What our customers say</h2>
+            <p className="heading-section reviews__title">What our customers say</p>
           </Reveal>
 
           <div className="reviews__scroller">

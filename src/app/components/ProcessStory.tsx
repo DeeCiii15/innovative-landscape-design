@@ -282,9 +282,9 @@ export function ProcessStory({ family = "company" }: { family?: ProcessStoryFami
         <div ref={stickyRef} className="process-story__sticky">
           <div className="container-main process-story__sticky-inner">
             <div className="process-story__intro">
-              <h2 id="process-story-heading" className="heading-section">
+              <p id="process-story-heading" className="heading-section">
                 {copy.heading}
-              </h2>
+              </p>
               <p className="lead">{copy.lead}</p>
             </div>
 
@@ -319,7 +319,7 @@ export function ProcessStory({ family = "company" }: { family?: ProcessStoryFami
                       </button>
                       <span className="process-story__dot" aria-hidden />
                       <div className="process-story__copy">
-                        <h3 className="process-story__title">{phase.title}</h3>
+                        <p className="process-story__title">{phase.title}</p>
                         <p className="process-story__line">{phase.line}</p>
                       </div>
                     </li>

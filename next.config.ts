@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { categories, categoryPath } from "./src/lib/categories";
 import { services } from "./src/lib/servicesData";
 
 const retiredPortfolioSlugs = [
@@ -8,6 +9,11 @@ const retiredPortfolioSlugs = [
     "landscaping",
     "lighting",
     "design",
+    "outdoor-lighting",
+    "irrigation",
+    "custom-landscape-design",
+    "turf-renovation-installation",
+    "turf-renovation",
   ]),
 ];
 
@@ -54,11 +60,23 @@ const nextConfig: NextConfig = {
       { source: "/projects/:path*", destination: "/portfolio/:path*", permanent: true },
       { source: "/our-process", destination: "/", permanent: true },
       { source: "/our-process/:path*", destination: "/", permanent: true },
-      { source: "/services/landscape-design", destination: "/services/landscape-enhancements", permanent: true },
-      { source: "/services/design", destination: "/services/landscape-enhancements", permanent: true },
+      { source: "/services/design", destination: categoryPath("landscape-design"), permanent: true },
+      { source: "/services/custom-landscape-design", destination: categoryPath("landscape-design"), permanent: true },
       { source: "/services/landscaping", destination: "/services/landscape-enhancements", permanent: true },
-      { source: "/services/lighting", destination: "/services/outdoor-lighting", permanent: true },
-      { source: "/services", destination: "/residential/landscape-services", permanent: true },
+      { source: "/services/lighting", destination: categoryPath("landscape-lighting"), permanent: true },
+      { source: "/services/outdoor-lighting", destination: categoryPath("landscape-lighting"), permanent: true },
+      { source: "/services/irrigation", destination: categoryPath("sprinkler-systems"), permanent: true },
+      { source: "/services", destination: "/", permanent: true },
+      { source: "/services/landscaper", destination: "/", permanent: true },
+      ...categories.map((category) => ({
+        source: `/services/${category.slug}`,
+        destination: categoryPath(category.slug),
+        permanent: true as const,
+      })),
+      { source: "/services/garden-maintenance", destination: "/services/total-landscape-maintenance", permanent: true },
+      { source: "/services/turf-renovation-installation", destination: "/services/sod-installation", permanent: true },
+      { source: "/services/turf-renovation", destination: "/services/sod-installation", permanent: true },
+      { source: "/portfolio/garden-maintenance", destination: "/portfolio", permanent: true },
       { source: "/about", destination: "/", permanent: true },
       { source: "/about-us", destination: "/", permanent: true },
       {
@@ -72,27 +90,35 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: "/planting-flowers-in-the-fall", destination: "/services/seasonal-color", permanent: true },
-      { source: "/florence-sc-landscape-design", destination: "/", permanent: true },
-      { source: "/residential", destination: "/residential/landscape-services", permanent: true },
-      { source: "/commercial", destination: "/commercial/landscape-services", permanent: true },
+      { source: "/florence-sc-landscape-design", destination: categoryPath("landscape-design"), permanent: true },
+      { source: "/residential", destination: "/", permanent: true },
+      { source: "/commercial", destination: "/", permanent: true },
+      { source: "/residential/landscape-services", destination: "/", permanent: true },
+      { source: "/residential/lawn-care-services", destination: categoryPath("lawn-care-services"), permanent: true },
+      { source: "/commercial/landscape-services", destination: "/", permanent: true },
+      {
+        source: "/commercial/property-maintenance-services",
+        destination: "/services/commercial-landscape-maintenance",
+        permanent: true,
+      },
       {
         source: "/residential/landscape-construction",
-        destination: "/residential/landscape-services",
+        destination: "/",
         permanent: true,
       },
       {
         source: "/residential/landscape-maintenance",
-        destination: "/residential/lawn-care-services",
+        destination: categoryPath("lawn-care-services"),
         permanent: true,
       },
       {
         source: "/commercial/landscape-construction",
-        destination: "/commercial/landscape-services",
+        destination: "/",
         permanent: true,
       },
       {
         source: "/commercial/landscape-maintenance",
-        destination: "/commercial/property-maintenance-services",
+        destination: "/services/commercial-landscape-maintenance",
         permanent: true,
       },
       { source: "/images/hero-aerial.jpg", destination: "/images/site/hero-aerial.jpg", permanent: true },

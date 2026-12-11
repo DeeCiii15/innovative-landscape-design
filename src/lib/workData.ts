@@ -1,3 +1,4 @@
+import { categoryPath, getCategoryBySlug } from "./categories";
 import { WORK_PATH } from "./siteConstants";
 import { getServiceBySlug } from "./servicesData";
 import type { ProjectPhoto, PropertyType } from "@/projects/types";
@@ -37,6 +38,10 @@ export function getWorkRelatedHref(item: WorkItem): { href: string; label: strin
   const service = getServiceBySlug(item.featuredServiceSlug);
   if (service) {
     return { href: `/services/${service.slug}`, label: service.name };
+  }
+  const category = getCategoryBySlug(item.featuredServiceSlug);
+  if (category) {
+    return { href: categoryPath(category.slug), label: category.name };
   }
   return { href: WORK_PATH, label: "Portfolio" };
 }

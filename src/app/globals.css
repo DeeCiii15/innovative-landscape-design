@@ -1501,6 +1501,30 @@ body {
     margin-top: 1.25rem;
   }
 
+  .about-block__copy .about__work-label {
+    margin-top: clamp(3rem, 6vw, 4.5rem);
+  }
+
+  .about__work {
+    margin-top: 1.5rem;
+    text-align: left;
+  }
+
+  .about__work a {
+    color: var(--color-brand-dark);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  .about__work a:hover {
+    color: var(--color-brand);
+  }
+
+  .about__work a:focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+
   .about__frame {
     position: relative;
     width: 100%;
@@ -2373,6 +2397,11 @@ body {
     line-height: 1.25;
     letter-spacing: -0.02em;
     color: var(--color-ink);
+  }
+
+  a.service-module__list-title {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
   }
 
   .service-module__list-text,
@@ -5062,4 +5091,122 @@ body {
     opacity: 1;
     transform: none;
   }
+}
+
+/* ================= CATEGORY GATES ================= */
+.category-gates {
+  background: #fff;
+  padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3.5rem, 7vw, 5.5rem);
+  scroll-margin-top: 6rem;
+}
+
+.category-gates__also {
+  margin: clamp(2.25rem, 4vw, 3.25rem) 0 0;
+}
+
+.category-gates__services {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+  margin: clamp(1.5rem, 3vw, 2.25rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.category-gates__card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: var(--color-ink);
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid color-mix(in srgb, var(--color-brand-dark) 14%, transparent);
+  transition: border-color 0.25s ease;
+}
+
+.category-gates__card:hover {
+  border-color: color-mix(in srgb, var(--color-brand) 70%, transparent);
+}
+
+.category-gates__card-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+
+.category-gates__card-image {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.category-gates__card:hover .category-gates__card-image {
+  transform: scale(1.04);
+}
+
+.category-gates__card-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.9rem 1rem 1.05rem;
+}
+
+.category-gates__service-name {
+  margin: 0;
+  font-family: var(--font-serif-face), ui-serif, Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  font-synthesis: none;
+  font-size: clamp(1.2rem, 1.6vw, 1.45rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--color-brand-dark);
+  transition: color 0.2s ease;
+}
+
+.category-gates__card:hover .category-gates__service-name {
+  color: var(--color-brand);
+}
+
+.category-gates__service-detail {
+  color: var(--color-muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.category-gates__grid {
+  margin-top: clamp(1.15rem, 2.5vw, 1.75rem);
+}
+
+@media (min-width: 640px) {
+  .category-gates__services {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-gates__card-image,
+  .category-gates__card,
+  .category-gates__service-name {
+    transition: none;
+  }
+
+  .category-gates__card:hover .category-gates__card-image {
+    transform: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .category-gates__services {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .category-gates .category-gates__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.category-gates .project-tile__name {
+  margin: 0;
 }

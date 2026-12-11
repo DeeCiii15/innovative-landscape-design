@@ -25,7 +25,7 @@ export const siteConfig = {
   shortName: "ILD",
   tagline: "Beautiful, functional landscapes in Florence, SC",
   description:
-    "Florence, SC landscape company for hardscapes, lighting, water features, irrigation, planting, and lawn care. Serving the Florence area for more than 20 years.",
+    "Landscaper in Florence, SC for hardscapes, lighting, water features, irrigation, planting, and lawn care. Serving the Florence area for more than 20 years.",
   url: CANONICAL_SITE_URL,
   logo: "/images/logo-lockup.png",
   heroImage: siteImages.coitSunroomLawn,
@@ -46,10 +46,9 @@ export const siteConfig = {
   featuredBeforeAfterId: "yard-redesign",
   aboutWelcome: "Florence's premier landscaper",
   aboutLead: "Who we are",
+  workLead: "What we do",
   aboutIntro:
     "For more than 20 years, we've helped homeowners and businesses throughout the Florence area plan, build, and care for outdoor spaces—from the first design through planting, hardscapes, lighting, and water features.",
-  aboutBody:
-    "We design and build beautiful, functional landscapes with creative solutions and high-quality work. A professional, personal approach grounded in integrity and reliability is how we earn the privilege to be the landscape company you trust—and we aim for results that exceed expectations every time.",
   aboutValues:
     "Passion drives us to go further for every customer. Reliability means we do what we say when we say we'll do it. Integrity keeps honesty and respect at the center of every job. We invest in people, equipment, and process so the finished landscape lasts—and we keep looking for better ways to serve our customers, staff, vendors, and community.",
   trustHeading: "Want to know what makes us the best?",
@@ -95,8 +94,8 @@ export const siteConfig = {
     galleryImageAlt: s.galleryImageAlt,
   })),
   teamPhoto: {
-    src: siteImages.aboutConsultation,
-    alt: "Landscape designer discussing yard plans with homeowners in their backyard",
+    src: siteImages.gardenEstate,
+    alt: "A finished garden with palms, a brick walk, and seasonal color",
   },
   aboutBg: siteImages.aboutBg,
   serviceAreas: [...SERVICE_AREAS],
@@ -107,7 +106,7 @@ export const siteConfig = {
       source: "Google",
       rating: 5,
       text: "They removed my old grass in my yard, graded, and installed new sod. Awesome job. Thank you, Scott!!",
-      service: "Turf renovation",
+      service: "Sod installation",
     },
     {
       id: "review-joe-young",

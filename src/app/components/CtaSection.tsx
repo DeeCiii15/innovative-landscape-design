@@ -12,6 +12,7 @@ export function CtaSection({
   backgroundImage = siteImages.ctaAerial,
   backgroundImageAlt = "Aerial view of a finished front-yard landscape",
   revealFixed = true,
+  asHeading = true,
 }: {
   className?: string;
   headline?: string;
@@ -19,6 +20,7 @@ export function CtaSection({
   backgroundImage?: string;
   backgroundImageAlt?: string;
   revealFixed?: boolean;
+  asHeading?: boolean;
 }) {
   return (
     <section className={`cta-section section--tight ${className}`.trim()}>
@@ -44,7 +46,11 @@ export function CtaSection({
           ) : null}
           <div className="cta__grid">
             <div>
-              <h2 className="cta__title">{headline ?? siteConfig.ctaHeadline}</h2>
+              {asHeading ? (
+                <h2 className="cta__title">{headline ?? siteConfig.ctaHeadline}</h2>
+              ) : (
+                <p className="cta__title">{headline ?? siteConfig.ctaHeadline}</p>
+              )}
               <p className="cta__text">{subheadline ?? siteConfig.ctaSubheadline}</p>
             </div>
             <div className="cta__actions">

@@ -32,7 +32,7 @@ function LogoItem({
 export function TrustedBy() {
   return (
     <div className="trusted-by__banner">
-      <h2 className="trusted-by__title">Companies that trust us</h2>
+      <p className="trusted-by__title">Companies that trust us</p>
       <div className="trusted-by__viewport">
         <ul className="trusted-by__row">
           {companies.map((company) => (

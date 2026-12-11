@@ -46,7 +46,7 @@ function WriteInChars({ text, delay = 0 }: { text: string; delay?: number }) {
 }
 
 export function WelcomeLine() {
-  const ref = useRef<HTMLHeadingElement>(null);
+  const ref = useRef<HTMLParagraphElement>(null);
   const [phase, setPhase] = useState<"idle" | "waiting" | "inview">("idle");
   const title = siteConfig.aboutWelcome;
   const sinceDelay = title.length * LETTER_STAGGER_MS + 120;
@@ -66,7 +66,7 @@ export function WelcomeLine() {
 
   return (
     <div className="welcome-line-wrap">
-      <h1
+      <p
         ref={ref}
         className={`welcome-line-block${phase === "waiting" ? " is-waiting" : ""}${phase === "inview" ? " is-inview" : ""}`}
       >
@@ -79,7 +79,7 @@ export function WelcomeLine() {
         <span className="welcome-line__since">
           <WriteInChars text={SINCE_TEXT} delay={sinceDelay} />
         </span>
-      </h1>
+      </p>
     </div>
   );
 }

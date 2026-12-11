@@ -6,14 +6,13 @@
   "city": "Florence",
   "serviceSlugs": [
     "landscape-enhancements",
-    "turf-renovation-installation",
-    "outdoor-lighting",
-    "irrigation",
+    "sod-installation",
+    "landscape-lighting",
+    "sprinkler-systems",
     "drainage-grading",
     "total-landscape-maintenance",
     "lawn-maintenance",
     "turf-care",
-    "garden-maintenance",
     "seasonal-color",
     "seasonal-cleanup",
     "mulch-and-pine-straw",
@@ -22,7 +21,7 @@
   "featuredServiceSlug": "landscape-enhancements",
   "cover": "01.jpg",
   "serviceCovers": {
-    "outdoor-lighting": "07.jpg"
+    "landscape-lighting": "07.jpg"
   },
   "description": "Take a look at this beautifully curated Florence front yard. We worked with the homeowner on the design and gave the yard a completely new look, with new beds, plants, trees, mulch, a full regrade of the slope, irrigation, and sod. At night, the lighting brings out the front of the home, the walk, and the trees.",
   "metaDescription": "A beautifully curated Florence front yard with new beds, plants, trees, mulch, a regraded slope, irrigation, sod, and night lighting.",

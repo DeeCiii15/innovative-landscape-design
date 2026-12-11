@@ -1,5 +1,5 @@
 import { AboutSection } from "./components/AboutSection";
-import { AudienceSplit } from "./components/AudienceSplit";
+import { CategoryGates } from "./components/CategoryGates";
 import { CtaSection } from "./components/CtaSection";
 import { CustomerPortalNote } from "./components/CustomerPortalNote";
 import { Hero } from "./components/Hero";
@@ -13,13 +13,14 @@ export default function Home() {
     <div className="home">
       <Hero />
       <AboutSection />
-      <AudienceSplit />
+      <CategoryGates />
       <ProcessStory family="company" />
       <CustomerPortalNote compact />
       <PortfolioMarquee />
       <ReviewsSection />
       <CtaSection
         revealFixed
+        asHeading={false}
         backgroundImage={siteImages.ctaAerial}
         backgroundImageAlt="Aerial view of a curved front-yard lawn and planting beds"
       />

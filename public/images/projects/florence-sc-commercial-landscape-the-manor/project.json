@@ -7,14 +7,14 @@
   "serviceSlugs": [
     "hardscapes",
     "water-features",
-    "outdoor-lighting",
+    "landscape-lighting",
     "drainage-grading",
     "landscape-enhancements"
   ],
   "featuredServiceSlug": "landscape-enhancements",
   "cover": "DJI_0139.JPG",
   "serviceCovers": {
-    "outdoor-lighting": "20201023_200716.jpg"
+    "landscape-lighting": "20201023_200716.jpg"
   },
   "description": "The middle of the grounds at The Manor is a putting garden, with a gazebo and walks through the beds. Closer to the building, those walks open onto a courtyard and a waterfall. After dark, the lights pick up the paths and the stone.",
   "metaDescription": "Putting garden, gazebo, courtyard, and waterfall at The Manor in Florence, with lighting along the walks.",

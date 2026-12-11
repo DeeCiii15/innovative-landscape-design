@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { audienceHubs } from "@/lib/audienceHubs";
+import { categories, categoryPath } from "@/lib/categories";
 import { services } from "@/lib/servicesData";
 import { getProjects } from "@/lib/loadProjects";
 import { getSiteUrl, CAREERS_PATH, WORK_PATH } from "@/lib/siteConstants";
@@ -17,9 +17,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}${WORK_PATH}`, lastModified: now, changeFrequency: "weekly", priority: 0.85 },
   ];
 
-  for (const hub of audienceHubs) {
+  for (const category of categories) {
     entries.push({
-      url: `${base}${hub.path}`,
+      url: `${base}${categoryPath(category.slug)}`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.92,

@@ -4,6 +4,8 @@ type PageHeroProps = {
   title: string;
   /** Italic serif word(s), same role as “Florence” on the home hero. */
   accent?: string;
+  /** Renders “{title} in Florence, SC”, with Florence and SC in the place style. */
+  withPlace?: boolean;
   image: string;
   imageAlt?: string;
   /** Kept for callers; heroes never apply a dark overlay. */
@@ -15,11 +17,12 @@ type PageHeroProps = {
 export function PageHero({
   title,
   accent,
+  withPlace = false,
   image,
   imageAlt = "",
   titleAs = "h1",
 }: PageHeroProps) {
-  const label = [title, accent].filter(Boolean).join(" ");
+  const label = withPlace ? `${title} in Florence, SC` : [title, accent].filter(Boolean).join(" ");
   const TitleTag = titleAs;
 
   return (
@@ -33,7 +36,11 @@ export function PageHero({
       <div className="container-main hero__inner">
         <div className="section-reveal flex flex-1 flex-col items-center justify-center text-center">
           <TitleTag className="heading-hero hero__headline hero__headline--page">
-            {accent ? (
+            {withPlace ? (
+              <>
+                {title} in <em className="hero__place">Florence</em>, <em className="hero__place">SC</em>
+              </>
+            ) : accent ? (
               <>
                 {title ? <>{title} </> : null}
                 <em className="hero__place">{accent}</em>

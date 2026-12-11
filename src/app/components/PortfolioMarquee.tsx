@@ -37,7 +37,7 @@ export function PortfolioMarquee() {
         <Reveal>
           <div className="portfolio-marquee__head">
             <div className="portfolio-marquee__titles">
-              <h2 className="heading-section">Get inspired</h2>
+              <p className="heading-section">Get inspired</p>
               <p className="portfolio-marquee__subhead">Some projects we're proud of</p>
             </div>
             <Link href={WORK_PATH} className="link-arrow portfolio-marquee__head-link shrink-0">

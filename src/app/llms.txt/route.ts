@@ -1,4 +1,4 @@
-import { audienceHubs } from "@/lib/audienceHubs";
+import { categories, categoryPath } from "@/lib/categories";
 import { siteConfig } from "@/lib/siteConfig";
 import {
   CAREERS_PATH,
@@ -15,11 +15,6 @@ export const dynamic = "force-static";
 
 function href(path: string) {
   return `${getSiteUrl()}${path}`;
-}
-
-function hubLabel(audience: "residential" | "commercial", name: string) {
-  const prefix = audience === "residential" ? "Residential" : "Commercial";
-  return name.toLowerCase().startsWith(prefix.toLowerCase()) ? name : `${prefix} ${name}`;
 }
 
 function buildLlmsTxt() {
@@ -46,10 +41,10 @@ function buildLlmsTxt() {
     "",
     `${SERVICE_AREAS.join(", ")}, South Carolina.`,
     "",
-    "## Hub pages",
+    "## Service categories",
     "",
-    ...audienceHubs.map(
-      (hub) => `- [${hubLabel(hub.audience, hub.name)}](${href(hub.path)}): ${hub.navBlurb}`,
+    ...categories.map(
+      (category) => `- [${category.name}](${href(categoryPath(category.slug))}): ${category.navBlurb}`,
     ),
     "",
     "## Landscape construction services",

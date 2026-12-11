@@ -1,4 +1,4 @@
-import { audienceHubs } from "@/lib/audienceHubs";
+import { categories, categoryPath } from "@/lib/categories";
 import { siteConfig } from "@/lib/siteConfig";
 import {
   BUSINESS_GEO,
@@ -54,12 +54,12 @@ export function JsonLdLocalBusiness() {
             url: `${base}/services/${service.slug}`,
           },
         })),
-        ...audienceHubs.map((hub) => ({
+        ...categories.map((category) => ({
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: hub.name,
-            url: `${base}${hub.path}`,
+            name: category.name,
+            url: `${base}${categoryPath(category.slug)}`,
           },
         })),
       ],

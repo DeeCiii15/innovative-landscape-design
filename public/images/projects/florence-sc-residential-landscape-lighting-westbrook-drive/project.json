@@ -5,12 +5,12 @@
   "neighborhood": "Westbrook",
   "city": "Florence",
   "serviceSlugs": [
-    "outdoor-lighting"
+    "landscape-lighting"
   ],
-  "featuredServiceSlug": "outdoor-lighting",
+  "featuredServiceSlug": "landscape-lighting",
   "cover": "05.jpg",
   "serviceCovers": {
-    "outdoor-lighting": "05.jpg"
+    "landscape-lighting": "05.jpg"
   },
   "description": "Landscape lighting for a brick home on Westbrook Drive in Florence. The entry columns, the gate, and the front of the house are lit, and the trees are uplighted along the lawn where the yard meets the golf course.",
   "metaDescription": "Landscape lighting on Westbrook Drive in Florence: the brick entry, the front of the house, and the trees along the golf course.",

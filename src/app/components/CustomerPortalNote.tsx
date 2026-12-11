@@ -8,9 +8,9 @@ export function CustomerPortalNote({ compact = false }: { compact?: boolean }) {
     >
       <div className="container-main portal-note__inner">
         <div className="portal-note__copy">
-          <h2 id="portal-note-heading" className="portal-note__heading">
+          <p id="portal-note-heading" className="portal-note__heading">
             {compact ? "Customer portal" : "Track progress and billing in your own customized portal"}
-          </h2>
+          </p>
           <p className="portal-note__body">
             Our customers are able to log in to view jobs, invoices, payments, and set up auto pay
             in their own personalized portal.

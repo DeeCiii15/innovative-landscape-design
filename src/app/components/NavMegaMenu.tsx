@@ -2,32 +2,30 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useMemo } from "react";
-import { getHubsForAudience, type Audience } from "@/lib/audienceHubs";
+import type { NavChild } from "@/lib/nav";
 
 export function NavMegaMenu({
-  audience,
+  items,
   onNavigate,
 }: {
-  audience: Audience;
+  items: readonly NavChild[];
   onNavigate: () => void;
 }) {
   const pathname = usePathname();
-  const hubs = useMemo(() => getHubsForAudience(audience), [audience]);
 
   return (
     <div className="nav-mega">
-      {hubs.map((hub) => {
-        const isActive = pathname === hub.path || pathname.startsWith(`${hub.path}/`);
+      {items.map((item) => {
+        const isActive = pathname === item.href;
         return (
           <Link
-            key={hub.id}
-            href={hub.path}
+            key={item.href}
+            href={item.href}
             className={`nav-mega__hub${isActive ? " is-active" : ""}`}
             onClick={onNavigate}
           >
-            <p className="nav-mega__title">{hub.navLabel}</p>
-            <p className="nav-mega__blurb">{hub.navBlurb}</p>
+            <p className="nav-mega__title">{item.label}</p>
+            <p className="nav-mega__blurb">{item.blurb}</p>
           </Link>
         );
       })}

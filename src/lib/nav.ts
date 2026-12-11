@@ -1,4 +1,4 @@
-import { getHubsForAudience, type Audience } from "./audienceHubs";
+import { categories, categoryPath } from "./categories";
 import { CAREERS_PATH, WORK_PATH } from "./siteConstants";
 
 export function navLinkClass(isActive: boolean): string {
@@ -21,37 +21,36 @@ export function navLinkIsActive(pathname: string, href: string): boolean {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-type NavChild = { href: string; label: string };
+export type NavChild = { href: string; label: string; blurb: string };
 
 export type NavLink =
-  | { href: string; label: string; children?: never; isActive?: never; audience?: never }
+  | { href: string; label: string; children?: undefined; isActive?: undefined }
   | {
       label: string;
-      audience: Audience;
       children: readonly NavChild[];
       isActive: (pathname: string) => boolean;
-      href?: never;
     };
 
 export const navLinks: readonly NavLink[] = [
   { href: "/#about", label: "About" },
   {
-    label: "Residential",
-    audience: "residential",
-    isActive: (pathname) => pathname.startsWith("/residential/"),
-    children: getHubsForAudience("residential").map((hub) => ({
-      href: hub.path,
-      label: hub.navLabel,
-    })),
-  },
-  {
-    label: "Commercial",
-    audience: "commercial",
-    isActive: (pathname) => pathname.startsWith("/commercial/"),
-    children: getHubsForAudience("commercial").map((hub) => ({
-      href: hub.path,
-      label: hub.navLabel,
-    })),
+    label: "Services",
+    isActive: (pathname) =>
+      pathname.startsWith("/services/") ||
+      pathname === "/services" ||
+      pathname.startsWith("/service-category/"),
+    children: [
+      {
+        href: "/#services",
+        label: "Landscaper services",
+        blurb: "Drainage, hardscapes, sod, kitchens, water features, and commercial work.",
+      },
+      ...categories.map((category) => ({
+        href: categoryPath(category.slug),
+        label: category.navLabel,
+        blurb: category.navBlurb,
+      })),
+    ],
   },
   { href: WORK_PATH, label: "Portfolio" },
   { href: CAREERS_PATH, label: "Careers" },

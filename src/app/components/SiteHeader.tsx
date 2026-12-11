@@ -15,8 +15,7 @@ function pathUsesHeroOverlay(pathname: string): boolean {
   return (
     pathname === "/" ||
     pathname.startsWith("/services/") ||
-    pathname.startsWith("/residential/") ||
-    pathname.startsWith("/commercial/") ||
+    pathname.startsWith("/service-category/") ||
     pathname === "/contact" ||
     pathname === CAREERS_PATH ||
     pathname.startsWith(`${CAREERS_PATH}/`) ||
@@ -189,7 +188,7 @@ export function SiteHeader() {
                     aria-label={link.label}
                     hidden={!isOpen}
                   >
-                    <NavMegaMenu audience={link.audience} onNavigate={closeDropdownNow} />
+                    <NavMegaMenu items={link.children} onNavigate={closeDropdownNow} />
                   </div>
                 </div>
               );
@@ -287,7 +286,7 @@ export function SiteHeader() {
                       </button>
                       {isOpen && (
                         <div className="mobile-nav__sublinks">
-                          <NavMegaMenu audience={link.audience} onNavigate={() => setMenuOpen(false)} />
+                          <NavMegaMenu items={link.children} onNavigate={() => setMenuOpen(false)} />
                         </div>
                       )}
                     </div>

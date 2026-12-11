@@ -62,12 +62,12 @@ export const processSteps: ProcessStep[] = [
     ],
     appliesTo: [
       { slug: "landscape-enhancements", label: "Landscape enhancements" },
-      { slug: "turf-renovation-installation", label: "Turf renovation and installation" },
+      { slug: "sod-installation", label: "Sod installation" },
       { slug: "hardscapes", label: "Hardscapes" },
       { slug: "outdoor-kitchens", label: "Outdoor kitchens" },
-      { slug: "outdoor-lighting", label: "Landscape lighting" },
+      { slug: "landscape-lighting", label: "Landscape lighting" },
       { slug: "water-features", label: "Water features" },
-      { slug: "irrigation", label: "Irrigation and water management" },
+      { slug: "sprinkler-systems", label: "Sprinkler systems" },
       { slug: "drainage-grading", label: "Drainage and grading" },
     ],
     ctaHeadline: "Ready to plan the landscape?",
@@ -104,12 +104,12 @@ export const processSteps: ProcessStep[] = [
     ],
     appliesTo: [
       { slug: "landscape-enhancements", label: "Landscape enhancements" },
-      { slug: "turf-renovation-installation", label: "Turf renovation and installation" },
+      { slug: "sod-installation", label: "Sod installation" },
       { slug: "hardscapes", label: "Hardscapes" },
       { slug: "outdoor-kitchens", label: "Outdoor kitchens" },
-      { slug: "outdoor-lighting", label: "Landscape lighting" },
+      { slug: "landscape-lighting", label: "Landscape lighting" },
       { slug: "water-features", label: "Water features" },
-      { slug: "irrigation", label: "Irrigation and water management" },
+      { slug: "sprinkler-systems", label: "Sprinkler systems" },
       { slug: "drainage-grading", label: "Drainage and grading" },
     ],
     ctaHeadline: "Have a plan you want built?",
@@ -133,7 +133,7 @@ export const processSteps: ProcessStep[] = [
     sections: [
       {
         title: "Total landscape maintenance",
-        body: "An ongoing program for the entire property that can include lawn care, garden maintenance, seasonal cleanup, seasonal color, turf care, mulch, and pruning.",
+        body: "An ongoing program for the entire property that can include lawn care, seasonal cleanup, seasonal color, turf care, mulch, and pruning.",
         href: "/services/total-landscape-maintenance",
       },
       {
@@ -157,11 +157,6 @@ export const processSteps: ProcessStep[] = [
         href: "/services/seasonal-color",
       },
       {
-        title: "Garden maintenance services",
-        body: "Ornamental beds, plant health, and ongoing garden care.",
-        href: "/services/garden-maintenance",
-      },
-      {
         title: "Mulch and pine straw",
         body: "Measure, edge, install mulch or pine straw, and clean surrounding lawn and hardscape.",
         href: "/services/mulch-and-pine-straw",
@@ -178,7 +173,6 @@ export const processSteps: ProcessStep[] = [
       { slug: "turf-care", label: "Turf care" },
       { slug: "seasonal-cleanup", label: "Seasonal cleanup" },
       { slug: "seasonal-color", label: "Seasonal color and enhancements" },
-      { slug: "garden-maintenance", label: "Garden maintenance services" },
       { slug: "mulch-and-pine-straw", label: "Mulch and pine straw" },
       { slug: "pruning-and-cleanup", label: "Pruning and cleanup" },
     ],
@@ -222,8 +216,8 @@ export const processPhases: readonly ProcessPhase[] = [
     label: "Design",
     title: "Design",
     line: "We meet on site, learn the goals and budget, then present a 2D and 3D plan you can review before anyone breaks ground.",
-    image: siteImages.services.design,
-    imageAlt: "2D landscape design plan with a plant legend listing species and quantities",
+    image: siteImages.gardenEstate,
+    imageAlt: "A finished garden with palms, a brick walk, and seasonal color",
   },
   {
     slug: "prep",
