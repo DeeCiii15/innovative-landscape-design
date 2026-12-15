@@ -12,8 +12,8 @@ export function Hero() {
 
       <div className="container-main hero__inner">
         <div className="section-reveal flex flex-1 flex-col items-center justify-center text-center">
-          <h1 className="heading-hero hero__headline">
-            Landscaper in <em className="hero__place">Florence</em>, <em className="hero__place">SC</em>
+          <h1 className="heading-hero hero__headline hero__headline--page">
+            Landscaper in Florence, SC
           </h1>
         </div>
       </div>

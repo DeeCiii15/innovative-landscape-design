@@ -1,10 +1,14 @@
 {
   "slug": "florence-sc-residential-landscape-maintenance-coit-street",
-  "name": "Coit Street Lawn and Garden Maintenance",
+  "name": "Coit Street",
   "propertyType": "residential",
   "neighborhood": "Downtown Florence",
   "city": "Florence",
   "serviceSlugs": [
+    "landscape-enhancements",
+    "hardscapes",
+    "sod-installation",
+    "water-features",
     "total-landscape-maintenance",
     "lawn-maintenance",
     "turf-care",
@@ -13,9 +17,9 @@
     "seasonal-cleanup",
     "seasonal-color"
   ],
-  "featuredServiceSlug": "total-landscape-maintenance",
+  "featuredServiceSlug": "landscape-enhancements",
   "cover": "photo-29.jpg",
-  "description": "Coit Street is a downtown Florence yard we stay on all year. We mow and edge, keep the beds mulched, prune, and change the color with the season in the gardens, the baskets on the porch, and the pots by the steps. The point is a yard that looks tended every week, not only after a cleanup.",
-  "metaDescription": "Year-round lawn and garden care on Coit Street in downtown Florence, with mowing, mulched beds, pruning, and seasonal color.",
-  "story": "This one is maintenance, not a new install. On Coit Street we mow, edge, and blow off the walks and patio. The beds stay mulched and weeded, and we prune the shrubs and cut things back when the season turns. Color goes in the front beds, in baskets on the porch, and in the pots by the steps. It gets looked after all year, not just after a big cleanup."
+  "description": "This historic house in downtown Florence is our poster child. Years ago, we started this landscape from the ground up. We planted the bushes and the trees, and we installed the irrigation, the hardscapes, the water features, and the sod. This project allowed us to showcase our full range of services, and we are proud of the way it turned out. We are proud of the way it has stood the test of time over the years.",
+  "metaDescription": "Coit Street in downtown Florence: a historic house and a premier yard for design, detail, and landscape features, started from the ground up.",
+  "story": "This historic house in downtown Florence is our poster child. Years ago, we started this landscape from the ground up. We planted the bushes and the trees, and we installed the irrigation, the hardscapes, the water features, and the sod. This project allowed us to showcase our full range of services, and we are proud of the way it turned out. We are proud of the way it has stood the test of time over the years. This is a premier yard in Florence for design, detail, and landscape features. We have not seen another yard here that matches it. This is the level of detail you can expect in every project that we take on."
 }

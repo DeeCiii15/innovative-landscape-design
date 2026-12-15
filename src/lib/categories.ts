@@ -102,7 +102,7 @@ export const categories: readonly CategoryDef[] = [
     backLabel: "See other lawn care services",
     headline: "Care for",
     headlineAccent: "the lawn",
-    body: "Lawn care in Florence, SC keeps the turf and the edges around it in shape: mowing, fertilization, weed control, spring and fall cleanup, mulch, pine straw, shrub trimming, and seasonal color. Commercial lawn maintenance is its own page for businesses and HOAs. Most lawns here are centipede, Bermuda, or Zoysia, and they do not want the same height or the same feed.",
+    body: "Lawn care keeps the turf and the edges around it in shape: mowing, fertilization, weed control, spring and fall cleanup, mulch, pine straw, shrub trimming, and seasonal color. Commercial lawn maintenance is its own page for businesses and HOAs. Most lawns here are centipede, Bermuda, or Zoysia, and they do not want the same height or the same feed.",
     benefits:
       "Centipede burns if you scalp it in July or push a heavy summer fertilizer. Bermuda can be cut shorter and wants more feed. Zoysia sits between them. We set the mowing and the treatments to the grass in that yard. Cleanup and mulch can sit alongside mowing, or stand on their own.",
     ctaHeadline: "Need a lawn care schedule?",
@@ -164,7 +164,7 @@ export const categories: readonly CategoryDef[] = [
     backLabel: "See other landscape design services",
     headline: "Design the yard",
     headlineAccent: "before it is built",
-    body: "Landscape design in Florence, SC is the plan before the build. We walk the property, look at grade, sun, and how you use the yard, and draw the planting, walks, and outdoor rooms as one design. Garden design, yard designs, and a full custom landscape design are that same visit. Patio design, retaining wall design, and outdoor step construction are part of the hardscape page. Outdoor water feature design is part of the water features page. The install is a separate service once the plan is set.",
+    body: "Landscape design is the plan before the build. We walk the property, whether it is a lot on Forest Lake or a smaller yard. We look at the grade, the sun, and how you use the yard, and we draw the plan in 2D and 3D. The plan shows the sod, the flower beds, the sprinkler system, and the walks and outdoor rooms as one design. Garden design, yard designs, and a full custom landscape design are that same visit. Patio design, retaining wall design, and outdoor step construction are part of the hardscape page. Outdoor water feature design is part of the water features page. The install is a separate service once the plan is set.",
     benefits:
       "You can see the yard before anything is torn out. The plan shows what stays, what changes, and how patios, beds, and lawn fit together, so the build that follows is one job instead of a string of guesses.",
     ctaHeadline: "Want a plan before the build?",
@@ -192,7 +192,7 @@ export const categories: readonly CategoryDef[] = [
       },
       {
         title: "Custom landscape design",
-        body: "Custom landscape design is one plan drawn for this property. It covers the garden, the yard, and the outdoor rooms you want built, and it is what the install is priced from.",
+        body: "Custom landscape design is that 2D and 3D plan drawn for this property. It covers the sod, the flower beds, the sprinkler system, the garden, the yard, and the outdoor rooms you want built, and it is what the install is priced from.",
       },
     ],
     pages: [
@@ -215,7 +215,7 @@ export const categories: readonly CategoryDef[] = [
     backLabel: "See other landscape lighting services",
     headline: "The yard",
     headlineAccent: "after dark",
-    body: "Landscape lighting in Florence, SC covers landscape lighting design and landscape lighting installation. The work is low voltage outdoor lighting: pathway lighting, tree and house up lighting, and patio lighting, planned for how the property should look after dark. We are certified CAST installers. Fixtures are aimed so the light shows the landscape instead of washing the windows.",
+    body: "Landscape lighting covers landscape lighting design and landscape lighting installation. Near Francis Marion University, we plan how the front of the house and the walk should look after dark. The work is low voltage outdoor lighting: pathway lighting, tree and house up lighting, and patio lighting. We are certified CAST installers. CAST is the system that lights the trees, the walk, and the house after dark, all year. Fixtures are aimed so the light shows the landscape instead of washing the windows.",
     benefits:
       "The property is safer to walk at night, easier to welcome guests, and more useful after sunset. Shorter days are when that matters. A permanent system is what you use after dark through the holidays, without the glare of generic flood lights.",
     ctaHeadline: "Want the landscape to work after dark?",
@@ -260,7 +260,7 @@ export const categories: readonly CategoryDef[] = [
     backLabel: "See other sprinkler services",
     headline: "Water for",
     headlineAccent: "the landscape",
-    body: "Irrigation and sprinkler systems in Florence, SC cover sprinkler system installation, drip irrigation installation, smart irrigation controller installation, and repair of a system already in the ground. The layout follows the lawn, the beds, the water source, and how the property dries out in summer. Sun and shade in the same yard do not get the same amount of water.",
+    body: "Irrigation and sprinkler systems cover sprinkler system installation, drip irrigation installation, smart irrigation controller installation, and repair of a system already in the ground. The layout follows the lawn, the beds, the water source, and how the property dries out in summer. Sun and shade in the same yard do not get the same amount of water.",
     benefits:
       "Even coverage keeps new planting and turf alive through the heat, protects the investment in the landscape, and cuts down on dry spots, runoff, and overwatering. A system matched to the site is easier to live with than a one-zone timer fighting the whole yard.",
     ctaHeadline: "Want watering that matches the landscape?",
@@ -288,7 +288,7 @@ export const categories: readonly CategoryDef[] = [
       },
       {
         title: "Smart irrigation controller installation",
-        body: "Smart irrigation controller installation replaces a clock that runs every day. A Pee Dee storm should skip a cycle. We install controllers such as Orbit B-hyve, with weather-based adjustment, and we can help set the schedule after the system is in. A timer on the garage wall does not know it rained.",
+        body: "Smart irrigation controller installation uses Orbit B-hyve. The controller watches the weather live, so a Pee Dee storm skips a cycle. We can change the schedule from the office after the system is in, so the sod, the plants, and the trees get water when the week is dry. A timer on the garage wall does not know it rained.",
       },
       {
         title: "Repair and maintenance",

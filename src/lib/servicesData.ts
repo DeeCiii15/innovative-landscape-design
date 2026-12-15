@@ -23,8 +23,8 @@ export const SERVICE_HIGHLIGHTS = {
     linkHref: "https://eliteturfsc.com/",
   },
   smartIrrigation: {
-    heading: "Smart irrigation",
-    body: "We install smart irrigation controllers based on the needs of each client. These allow remote control and adjustment of watering schedules and can make it easier for us to help customers manage irrigation settings.",
+    heading: "Orbit B-hyve controllers",
+    body: "We install Orbit B-hyve controllers. They watch the weather live, and we can adjust the watering schedule from the office so the sod, the plants, and the trees get the water they need.",
   },
   castLighting: {
     heading: "Do you install low-voltage CAST lighting?",
@@ -32,7 +32,7 @@ export const SERVICE_HIGHLIGHTS = {
   },
   clifRock: {
     heading: "ClifRock certified installer",
-    body: "We are a certified ClifRock installer. This gives us another specialized option for creating custom outdoor living features, particularly outdoor kitchens, water features, fire features, and related masonry-style elements.",
+    body: "We are a certified ClifRock installer. Panel Masonry is lightweight, fiber-reinforced concrete molded to look like natural stone. We use it for patios, walls, outdoor kitchens, fire features, and water features.",
   },
   suppliers: {
     heading: "Long-term supplier relationships",
@@ -104,7 +104,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "you already have",
     intro:
       "Landscape enhancements improve what is already there—beds, trees, shrubs, bed edging, decorative rock, and planting—without requiring a full-yard renovation.",
-    body: "Landscape enhancements in Florence, SC improve the planting you already have—beds, trees, shrubs, bed edging, decorative rock, and new plants—without tearing out a finished yard. We look at what is working, what is tired, and what the property needs from the street and from the house, then install the plant and bed work as one job.",
+    body: "Landscape enhancements improve the planting you already have—beds, trees, shrubs, bed edging, decorative rock, and new plants—without tearing out a finished yard. On Irby Street, we often redo a front bed that has thinned out while the lawn is still fine. Those plants come from growers we have bought from for years, not a box-store rack or a nursery selling tired stock. We look at what is working, what is tired, and what the property needs from the street and from the house, then install the plant and bed work as one job.",
     benefits:
       "The result is a landscape that looks more complete and is easier to live with: stronger curb appeal, healthier plants in soil that can actually support them, and updates you can enjoy without the cost or disruption of a full-yard rebuild.",
     sections: [
@@ -118,7 +118,7 @@ export const services: ServiceDef[] = [
       },
       {
         title: "Trees and shrubs",
-        body: "Tree landscaping and shrub planting place new trees and shrubs for scale, screening, and long-term health—not just for how they look on install day.",
+        body: "Tree landscaping and shrub planting place new trees and shrubs from growers we have bought from for years, for scale, screening, and long-term health. A plant off a box-store rack is not what we put in the ground.",
       },
       {
         title: "Decorative rock",
@@ -131,7 +131,6 @@ export const services: ServiceDef[] = [
       {
         title: "Sod installation",
         body: "New lawns and tired turf are a separate job: lawn replacement and sod installation, not a planting update.",
-        href: "/services/sod-installation",
       },
     ],
     bullets: [
@@ -163,13 +162,13 @@ export const services: ServiceDef[] = [
     headlineAccent: "installed to last",
     intro:
       "Sod installation is the lawn-build side of the work, including lawn replacement: evaluate the existing lawn, correct the soil and grade, install sod, and check irrigation so the new lawn can establish.",
-    body: "Sod installation in Florence, SC is the lawn-build side of the landscape. Lawn replacement starts when the existing turf has to come out. We evaluate the soil, correct the grade, and loosen fill that builders packed hard. Then we lay sod that matches the light: centipede or Zoysia where oaks shade the yard, Bermuda where the lawn is in full sun. Seed on that clay, or on that packed soil, does not fix it. Mowing and treatments after install are separate services.",
+    body: "Sod installation is the lawn-build side of the landscape. Lawn replacement starts when the existing turf has to come out. A new house on Pamplico Highway often has grass that never took. We evaluate the soil, correct the grade, and loosen fill that builders packed hard. Most of the sod comes from Dargan Turf Farm in Darlington, which has supplied turf to the Pee Dee for years. Then we lay sod that matches the light: centipede or Zoysia where oaks shade the yard, Bermuda where the lawn is in full sun. Seed on that clay, or on that packed soil, does not fix it. Mowing and treatments after install are separate services.",
     benefits:
       "A rebuilt lawn changes how the whole property looks and how it holds up in the Pee Dee heat. Even coverage, a grade that sheds water, and irrigation that can actually reach the turf mean you are not fighting bare spots and runoff after the crew leaves.",
     sections: [
       {
         title: "Sod installation",
-        body: "We prep the soil, set the grade, and lay the sod tight the same day. The new lawn is watered before we leave. For the first weeks it needs water often enough that the roots grab, and it needs feet kept off it. Irrigation is checked so the coverage actually reaches the turf. Under the oaks in West Florence, the grass in the shade cannot be the same grass sitting in the open sun.",
+        body: "We prep the soil, set the grade, and lay the sod tight the same day. Most of that grass comes from Dargan Turf Farm in Darlington. The new lawn is watered before we leave. For the first weeks it needs water often enough that the roots grab, and it needs feet kept off it. Irrigation is checked so the coverage actually reaches the turf. Under the oaks in West Florence, the grass in the shade cannot be the same grass sitting in the open sun.",
       },
       {
         title: "Lawn replacement",
@@ -182,12 +181,10 @@ export const services: ServiceDef[] = [
       {
         title: "Lawn maintenance",
         body: "Mowing, edging, and cleanup once the new lawn is on a regular schedule.",
-        href: "/services/lawn-maintenance",
       },
       {
         title: "Turf care",
         body: "Fertilization and weed control once the sod is ready for a treatment plan.",
-        href: "/services/turf-care",
       },
     ],
     bullets: [
@@ -219,7 +216,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "and fire features",
     intro:
       "Hardscapes are the built outdoor rooms—patio design, walkways, steps, retaining walls, and fire features—set on a prepared base so they drain and last.",
-    body: "Hardscapes in Florence, SC are the built outdoor rooms—patios, walkways, steps, walls, and fire features—set on a prepared base so they drain and last in local weather. Patio design and the wall layout come first. Then we excavate, compact the base, and install pavers, natural stone, outdoor steps, seating walls, or retaining walls as part of the same job. Outdoor kitchens are a related build when you want cooking and gathering in the same space.",
+    body: "Hardscapes are the built outdoor rooms—patios, walkways, steps, walls, and fire features—set on a prepared base so they drain and last in local weather. Near the Country Club of South Carolina, the patio, the walk, and the wall are built on that prepared base. We build them with ClifRock Panel Masonry, lightweight fiber-reinforced concrete molded to look like natural stone. Patio design and the wall layout come first. Then we excavate, compact the base, and install the panels, pavers, natural stone, outdoor steps, seating walls, or retaining walls as part of the same job. Outdoor kitchens are a related build when you want cooking and gathering in the same space.",
     benefits:
       "A well-built hardscape gives you usable outdoor living, cleaner circulation through the yard, and a surface that does not heave or pond after storms. It also ties the house to the planting so the property reads as one landscape, not a patio dropped on the lawn.",
     sections: [
@@ -245,12 +242,11 @@ export const services: ServiceDef[] = [
       },
       {
         title: "Fire features",
-        body: "Fire pit installation and masonry-style fire features are built as part of the hardscape, including ClifRock options when that look is the right fit.",
+        body: "Fire pit installation and masonry-style fire features are built in the same ClifRock Panel Masonry as the patio and the walls.",
       },
       {
         title: "Outdoor kitchens",
-        body: "Layout, foundation, structure, appliances, and surrounding hardscape. See our outdoor kitchens page for the full process and ClifRock certification.",
-        href: "/services/outdoor-kitchens",
+        body: "Outdoor kitchen construction is the layout, foundation, structure, appliances, and the hardscape around the grill.",
       },
     ],
     bullets: [
@@ -282,7 +278,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "in the landscape",
     intro:
       "An outdoor kitchen is planned as part of the landscape—layout, foundation, structure, appliances, and the hardscape around it—so it works as a real gathering space, not an add-on.",
-    body: "Outdoor kitchen construction in Florence, SC is planned as part of the landscape. Layout, foundation, utilities, the counter and the grill, and the patio around them are one build. A grill on a cart is not this job. A counter in full sun is a kitchen you will not use in July, so the cover is part of the plan.",
+    body: "Outdoor kitchen construction is planned as part of the landscape. In Queensferry, the counter and the grill are planned with the patio, not added after the walking surface is already down. Layout, foundation, utilities, the counter and the grill, and the patio around them are one build. A grill on a cart is not this job. A counter in full sun is a kitchen you will not use in July, so the cover is part of the plan.",
     benefits:
       "You get a gathering space you will use: cooking, seating, and traffic planned together, gas, electric, and water run before the counter goes on, and the patio and planting finished so the kitchen belongs in the yard.",
     sections: [
@@ -297,17 +293,14 @@ export const services: ServiceDef[] = [
       {
         title: "Hardscapes",
         body: "The patio around the kitchen is part of the same build, so the cooking area and the walking surface are planned together.",
-        href: "/services/hardscapes",
       },
       {
         title: "Drainage and grading",
         body: "Water is moved off the kitchen and the patio before the surface is set.",
-        href: "/services/drainage-grading",
       },
       {
         title: "Landscape lighting",
         body: "Lighting for the kitchen and the places you sit, so the space works after dark.",
-        href: "/service-category/landscape-lighting",
       },
     ],
     bullets: [
@@ -341,7 +334,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "and streams",
     intro:
       "A water feature is sized and sited for the yard, then built as stone, plumbing, and planting together—so it looks settled in and keeps circulating.",
-    body: "Water features in Florence, SC cover outdoor water feature design, waterfall installation, and pond installation. We size and site the feature for the yard, then build it as stone, plumbing, and planting together so it looks settled in and keeps circulating.",
+    body: "Water features cover outdoor water feature design, waterfall installation, and pond installation. We size and site the feature for the yard, then build it as stone, plumbing, and planting together so it looks settled in and keeps circulating.",
     benefits:
       "Moving water cools a sitting area, masks street noise, and gives the landscape a focal point you can hear from the house. Built as one system, it keeps circulating instead of turning into a maintenance headache.",
     sections: [
@@ -387,7 +380,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "from problem areas",
     intro:
       "Drainage and grading fix how water moves across the property—low spots, soggy beds, and runoff toward the house—before planting or hardscape is asked to live with a bad grade.",
-    body: "Drainage and grading in Florence, SC fix how water moves across the property—low spots, soggy beds, and runoff toward the house—before planting or hardscape is asked to live with a bad grade. We evaluate elevations and flow, regrade where the soil is the problem, and install catch basins, piping, or swales when a system is needed.",
+    body: "Drainage and grading fix how water moves across the property—low spots, soggy beds, and runoff toward the house—before planting or hardscape is asked to live with a bad grade. On Alligator Road, water sits in the low spots and runs toward the house. We evaluate elevations and flow, regrade where the soil is the problem, and install catch basins, piping, or swales when a system is needed.",
     benefits:
       "Getting water off the house, out of beds, and into the right path protects foundations, keeps turf from drowning, and makes the rest of the landscape last. It is often the difference between a yard that stays usable after rain and one that stays wet.",
     sections: [
@@ -432,44 +425,37 @@ export const services: ServiceDef[] = [
     headlineAccent: "whole landscape",
     intro:
       "Total landscape maintenance is the full-property program: lawn, beds, pruning, seasonal cleanup, and color on one schedule based on what the landscape actually needs.",
-    body: "Total landscape maintenance in Florence, SC is the full-property care program: lawn, beds, pruning, seasonal cleanup, and color on one schedule based on what the landscape actually needs—not a generic mow-and-go list.",
+    body: "Total landscape maintenance is the full-property care program: lawn, beds, pruning, seasonal cleanup, and color on one schedule based on what the landscape actually needs—not a generic mow-and-go list.",
     benefits:
       "One plan keeps the whole property presentation-ready: turf, beds, and seasonal work handled together so nothing is left to wait until it looks neglected. Homes, HOAs, and commercial sites can all run on a total plan with frequency matched to the site.",
     sections: [
       {
         title: "Lawn maintenance services",
         body: "Mowing, edging, trimming, and blowing as part of the same visit that covers the rest of the property.",
-        href: "/services/lawn-maintenance",
       },
       {
         title: "Turf care",
         body: "Fertilization, weed control, and related lawn applications through our Elite Turf partnership.",
-        href: "/services/turf-care",
       },
       {
         title: "Mulch and pine straw",
         body: "Bed refresh with mulch or pine straw, edges redefined, and surrounding lawn and hardscape cleaned.",
-        href: "/services/mulch-and-pine-straw",
       },
       {
         title: "Pruning and cleanup",
         body: "Selective pruning for appearance, size, and plant health, with debris hauled off.",
-        href: "/services/pruning-and-cleanup",
       },
       {
         title: "Seasonal cleanup",
         body: "Spring and fall debris, cutback, and bed cleanup so the property is ready for the next season.",
-        href: "/services/seasonal-cleanup",
       },
       {
         title: "Seasonal color and enhancements",
         body: "Annuals and rotating color displays when you want beds to change with the season.",
-        href: "/services/seasonal-color",
       },
       {
         title: "Lawn care services",
         body: "Mowing, fertilization, cleanup, mulch, shrub trimming, and seasonal color can each be booked on their own.",
-        href: "/service-category/lawn-care-services",
       },
     ],
     bullets: [
@@ -502,7 +488,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "and blow",
     intro:
       "Lawn maintenance is turf-only care: mow at the right height, edge beds and hard surfaces, trim what the mower cannot reach, and blow paved areas after each visit.",
-    body: "Lawn maintenance in Florence, SC is turf-only care: we mow at the height the grass needs, edge beds and hard surfaces, trim what the mower cannot reach, and blow paved areas after each visit. Centipede, Bermuda, and Zoysia are not cut at the same height.",
+    body: "Lawn maintenance is turf-only care: we mow at the height the grass needs, edge beds and hard surfaces, trim what the mower cannot reach, and blow paved areas after each visit. In Windsor Forest, centipede, Bermuda, and Zoysia are not cut at the same height.",
     benefits:
       "A consistent mow-and-edge schedule keeps the property looking finished from the street, protects turf health, and makes the rest of the landscape read as cared-for. Height and frequency follow the season so the lawn is not scalped in summer or left ragged between visits.",
     sections: [
@@ -517,7 +503,6 @@ export const services: ServiceDef[] = [
       {
         title: "Turf applications",
         body: "Fertilization, pre-emergent and post-emergent weed control, and related treatments can be added through turf care and our Elite Turf partnership.",
-        href: "/services/turf-care",
       },
     ],
     bullets: [
@@ -553,7 +538,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "for the next season",
     intro:
       "Seasonal cleanup is the yard cleanup for spring and fall: leaves, limbs, plant debris, cutback, and bed cleaning so the property is ready for the season ahead.",
-    body: "Seasonal cleanup in Florence, SC is the yard cleanup for spring and fall: leaves, limbs, plant debris, cutback, and bed cleaning so the property is ready for the season ahead. It is a defined visit, not a substitute for weekly lawn maintenance.",
+    body: "Seasonal cleanup is the yard cleanup for spring and fall: leaves, limbs, plant debris, cutback, and bed cleaning so the property is ready for the season ahead. It is a defined visit, not a substitute for weekly lawn maintenance.",
     benefits:
       "Clearing debris and cutting back spent growth keeps beds from smothering, reduces hiding places for pests, and gives the lawn and planting a clean start. The property looks tended at the season change instead of carrying last year's mess into the next.",
     sections: [
@@ -572,7 +557,6 @@ export const services: ServiceDef[] = [
       {
         title: "Lawn maintenance",
         body: "Weekly mowing is a separate schedule. This visit is the spring or fall cleanup, not a substitute for that route.",
-        href: "/services/lawn-maintenance",
       },
     ],
     bullets: [
@@ -603,7 +587,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "with the season",
     intro:
       "Seasonal color and enhancements are rotating flowers and accent plants—designed, installed, and swapped so beds stay in bloom through the year.",
-    body: "Seasonal color and enhancements in Florence, SC are rotating flowers and accent plants—designed, installed, and swapped so beds stay in bloom through the year. We remove spent material, amend soil, install the display, and finish with mulch and cleanup.",
+    body: "Seasonal color and enhancements are rotating flowers and accent plants—designed, installed, and swapped so beds stay in bloom through the year. In Five Points, those beds face the street. We remove spent material, amend soil, install the display, and finish with mulch and cleanup.",
     benefits:
       "Beds stay in season at the front door, an HOA entrance, or a commercial entrance, which is often the first thing people see. Color that is planned for the property looks intentional, not like leftover flats.",
     sections: [
@@ -649,7 +633,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "the turf",
     intro:
       "Turf care is the treatment side of the lawn: fertilization, weed control, and related applications so the grass stays healthy between mows.",
-    body: "Turf care in Florence, SC is the treatment side of the lawn: fertilization, weed control, and related applications so the grass stays healthy between mows. This is not mowing, and it is not a sod rebuild—those are separate services.",
+    body: "Turf care is the treatment side of the lawn: fertilization, weed control, and related applications so the grass stays healthy between mows. Near Florence Country Club, the schedule matches the type of grass, not one rate for every lawn. This is not mowing, and it is not a sod rebuild—those are separate services.",
     benefits:
       "A feeding and weed-control plan matched to the season keeps turf dense, greener, and better able to crowd out weeds. That protects the look of the lawn and the investment in mowing or a new install.",
     sections: [
@@ -663,18 +647,15 @@ export const services: ServiceDef[] = [
       },
       {
         title: "With lawn maintenance",
-        body: "Turf care can sit on its own or run alongside a mowing schedule. See lawn maintenance services when you also need mow, edge, trim, and blow.",
-        href: "/services/lawn-maintenance",
+        body: "Turf care can sit on its own or run alongside mowing, edging, trimming, and blowing.",
       },
       {
         title: "Sod installation",
         body: "A lawn that has to be replaced, rather than treated, is sod installation and lawn replacement.",
-        href: "/services/sod-installation",
       },
       {
         title: "Total landscape maintenance",
         body: "Turf care can also sit inside one plan for the whole property.",
-        href: "/services/total-landscape-maintenance",
       },
     ],
     bullets: [
@@ -706,7 +687,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "clean edges",
     intro:
       "Mulch and pine straw is a defined bed-refresh: measure, clean, redefine edges, install the material, and clean the surrounding lawn and hardscape.",
-    body: "Mulch and pine straw in Florence, SC is a bed-refresh: we measure, clean, redefine edges, install the material, and clean the surrounding lawn and hardscape. You can buy it as its own visit or include it in a plan for the whole property.",
+    body: "Mulch and pine straw is a bed-refresh: we measure, clean, redefine edges, install the material, and clean the surrounding lawn and hardscape. You can buy it as its own visit or include it in a plan for the whole property.",
     benefits:
       "Fresh material holds moisture, keeps weeds down, and makes beds look finished from the street. Clean edges and a tidy install are often the fastest way to make a property look cared-for without a full planting overhaul.",
     sections: [
@@ -725,7 +706,6 @@ export const services: ServiceDef[] = [
       {
         title: "Total landscape maintenance",
         body: "The same bed refresh can be part of one plan for the whole property instead of a one-time visit.",
-        href: "/services/total-landscape-maintenance",
       },
     ],
     bullets: [
@@ -757,7 +737,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "and shape",
     intro:
       "Pruning and cleanup is shrub trimming and selective tree work: cut for appearance, size, structure, and plant health, then haul the debris and leave the property clean.",
-    body: "Pruning and cleanup in Florence, SC is shrub trimming and selective work on trees. We evaluate what the plant needs, prune for appearance, size, structure, and health, then haul the debris and leave the property clean.",
+    body: "Pruning and cleanup is shrub trimming and selective work on trees. Along Third Loop Road, we often cut back a hedge that has grown over the walk. We evaluate what the plant needs, prune for appearance, size, structure, and health, then haul the debris and leave the property clean.",
     benefits:
       "The right cuts keep plants in scale with the house, improve health, and open up sight lines without the one-shape shear that weakens shrubs. You get a cleaner landscape and plants that can keep growing well after we leave.",
     sections: [
@@ -806,7 +786,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "the property",
     intro:
       "Commercial landscape maintenance is scheduled lawn care for businesses, HOAs, and other managed sites: mow, edge, trim, and blow on a frequency the property can keep.",
-    body: "Commercial landscape maintenance in Florence, SC is commercial lawn maintenance for businesses, HOAs, and other managed sites. We mow, edge, trim, and blow on a schedule built around access and how the property is seen from the street, so the turf looks finished for customers, tenants, and the board.",
+    body: "Commercial landscape maintenance is commercial lawn maintenance for businesses, HOAs, and other managed sites. A property off I-20 is seen from the parking lot and from the interstate. We mow, edge, trim, and blow on a schedule built around access and that view, so the turf looks finished for customers, tenants, and the board.",
     benefits:
       "A property that stays presentable between board meetings and business hours, without a homeowner mowing schedule forced onto a parking lot or an entrance. Bed care, seasonal cleanup, and color can be added as their own services when the site needs more than the lawn.",
     sections: [
@@ -825,7 +805,6 @@ export const services: ServiceDef[] = [
       {
         title: "Commercial landscaping",
         body: "The build for the entrance, the beds, and the sight lines when the property needs more than a mowing schedule.",
-        href: "/services/commercial-landscaping",
       },
     ],
     bullets: [
@@ -861,7 +840,7 @@ export const services: ServiceDef[] = [
     headlineAccent: "has to look finished",
     intro:
       "Commercial landscaping is the build and the care for a business, a church, or an HOA, planned around parking, sight lines, and an entrance that has to look right on a Monday morning.",
-    body: "Commercial landscaping in Florence, SC is the build and the care for a business, a church, or an HOA. The plan accounts for parking, sight lines, and the fact that the entrance has to look right when people arrive, not only on the day the crew leaves.",
+    body: "Commercial landscaping is the build and the care for a business, a church, or an HOA. The entrance at McLeod Hospital has to look right when people pull in. A smaller entrance has to do the same. The plan accounts for parking, sight lines, and a front that still looks right after the crew leaves.",
     benefits:
       "The work happens around customers and tenants. Beds at a corner stay low enough for drivers to see, and the plants are chosen for heat off the asphalt. A maintenance rhythm is set with the build, so the property manager is not calling every time a shrub covers a window.",
     sections: [
@@ -876,7 +855,6 @@ export const services: ServiceDef[] = [
       {
         title: "Commercial landscape maintenance",
         body: "Scheduled mowing, edging, trimming, and blowing for a business, church, or HOA after the entrance is built.",
-        href: "/services/commercial-landscape-maintenance",
       },
     ],
     bullets: [

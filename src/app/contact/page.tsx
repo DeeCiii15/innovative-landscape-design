@@ -87,9 +87,9 @@ export default function ContactPage() {
             </div>
 
             <p className="mt-6 text-sm text-[var(--color-muted)]">
-              Want to see how we work first?{" "}
-              <Link href="/#process" className="font-semibold text-[var(--color-green)] hover:underline">
-                See our process
+              Want to see a finished yard first?{" "}
+              <Link href="/#coit-street" className="font-semibold text-[var(--color-green)] hover:underline">
+                See the Coit Street project
               </Link>
               .
             </p>

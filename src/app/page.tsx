@@ -4,7 +4,7 @@ import { CtaSection } from "./components/CtaSection";
 import { CustomerPortalNote } from "./components/CustomerPortalNote";
 import { Hero } from "./components/Hero";
 import { PortfolioMarquee } from "./components/PortfolioMarquee";
-import { ProcessStory } from "./components/ProcessStory";
+import { CoitStreetFeature } from "./components/CoitStreetFeature";
 import { ReviewsSection } from "./components/ReviewsSection";
 import { siteImages } from "@/lib/siteImages";
 
@@ -14,7 +14,8 @@ export default function Home() {
       <Hero />
       <AboutSection />
       <CategoryGates />
-      <ProcessStory family="company" />
+      <CoitStreetFeature />
+      <div className="home-gap" aria-hidden="true" />
       <CustomerPortalNote compact />
       <PortfolioMarquee />
       <ReviewsSection />

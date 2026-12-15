@@ -2,9 +2,9 @@ import { HeroPhoto } from "./HeroPhoto";
 
 type PageHeroProps = {
   title: string;
-  /** Italic serif word(s), same role as “Florence” on the home hero. */
+  /** Closing words, set in the same face as the rest of the hero. */
   accent?: string;
-  /** Renders “{title} in Florence, SC”, with Florence and SC in the place style. */
+  /** Renders “{title} in Florence, SC” in the hero face. */
   withPlace?: boolean;
   image: string;
   imageAlt?: string;
@@ -36,18 +36,11 @@ export function PageHero({
       <div className="container-main hero__inner">
         <div className="section-reveal flex flex-1 flex-col items-center justify-center text-center">
           <TitleTag className="heading-hero hero__headline hero__headline--page">
-            {withPlace ? (
-              <>
-                {title} in <em className="hero__place">Florence</em>, <em className="hero__place">SC</em>
-              </>
-            ) : accent ? (
-              <>
-                {title ? <>{title} </> : null}
-                <em className="hero__place">{accent}</em>
-              </>
-            ) : (
-              title
-            )}
+            {withPlace
+              ? `${title} in Florence, SC`
+              : accent
+                ? `${title ? `${title} ` : ""}${accent}`
+                : title}
           </TitleTag>
         </div>
       </div>

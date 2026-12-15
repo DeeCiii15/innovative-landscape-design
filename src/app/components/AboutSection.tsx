@@ -25,35 +25,27 @@ export function AboutSection() {
         <Reveal delay={160}>
           <div className="about__body about__work lead">
             <p>
-              As a landscaper in Florence, South Carolina, we get calls all the time after hard rain, or
-              when a new house is finished and the lot is still bare. Summers here are hot, and a storm can
-              drop an inch of rain in an hour. Pee Dee clay holds that water, so a low yard in West Florence
-              can stay wet for days. New lots off Second Loop and out toward Effingham are packed hard by
-              builders. Putting grass on top of that clay, or on that packed soil, does not fix it.
+              As a landscaper in Florence, South Carolina, we set the work apart in the design phase. We
+              meet you in person on site and develop a game plan. We then draw that plan in 2D and 3D. That{" "}
+              <Link href="/service-category/landscape-design">landscape design</Link> shows the sod, the
+              flower beds, the sprinkler system, and the rest of the property, so you can see a lot on Forest
+              Lake, a front yard on Irby Street, or a house on Pamplico Highway before anything is torn out.
             </p>
             <p>
-              We start with the part that is failing. If water is sitting by the porch, we regrade the yard
-              so the rain moves away from the house. When the clay still will not let it go, we add{" "}
-              <Link href="/services/drainage-grading">drainage</Link>, a swale or a pipe, and give the water
-              a way out. If a slope is washing out, we rebuild the bank before we plant anything on it. That
-              is a <Link href="/services/hardscapes">retaining wall</Link>, steps where the yard changes
-              level, or stone on the face so the soil stays put.
-            </p>
-            <p>
-              Once the ground is stable, we build the yard you are going to use. We cut and plant the{" "}
-              <Link href="/services/landscape-enhancements">beds, trees, and shrubs</Link>, set the edging,
-              and lay the lawn so those pieces meet. Patios, walks, seating walls, and fire pits are the
-              parts you walk on and sit on. If you want to cook outside, we build the{" "}
-              <Link href="/services/outdoor-kitchens">outdoor kitchen</Link> into that patio, with the counter and
-              the grill in place and enough shade to use it in July. A{" "}
-              <Link href="/services/water-features">pond or a waterfall</Link> is planned with the rest of
-              the yard, then built so the water stays in the basin and the edge meets the grass.{" "}
-              <Link href="/services/sod-installation">New sod</Link> goes down only after the
-              grade will hold it.{" "}
-              <Link href="/service-category/sprinkler-systems">Irrigation</Link> is planned with that lawn
-              and the new planting, with heads on the turf and drip on the beds. After the build, we{" "}
-              <Link href="/services/total-landscape-maintenance">keep the grounds up</Link>, the beds, the
-              shrubs, and the edges, whether it is a home or a business.
+              We have longstanding relationships with local landscape suppliers and with suppliers
+              across much of the Southeast.{" "}
+              <Link href="/services/landscape-enhancements">Beds, trees, and shrubs</Link> come from that
+              network: a broad selection of plants, materials, and specialty products, not a box-store rack.{" "}
+              <Link href="/services/hardscapes">Hardscapes</Link> use ClifRock Panel Masonry, lightweight
+              fiber-reinforced concrete molded to look like natural stone. Most{" "}
+              <Link href="/services/sod-installation">new sod</Link> comes from Dargan Turf Farm in
+              Darlington, which has supplied turf to the Pee Dee for years.{" "}
+              <Link href="/service-category/sprinkler-systems">Irrigation</Link> runs on Orbit B-hyve
+              controllers. They watch the weather, and we can change the schedule from the office when the
+              weather turns hot and dry.{" "}
+              <Link href="/service-category/landscape-lighting">Landscape lighting</Link> is CAST. We are
+              certified installers, and the fixtures light the trees, the walk, and the house after dark all
+              year.
             </p>
           </div>
         </Reveal>

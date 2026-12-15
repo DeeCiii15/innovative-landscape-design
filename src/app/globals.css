@@ -190,15 +190,6 @@ body {
     text-shadow: 0 1px 18px rgba(0, 0, 0, 0.28);
   }
 
-  .hero__place {
-    font-family: var(--font-serif-face), ui-serif, Georgia, "Times New Roman", serif;
-    font-style: italic;
-    font-weight: 400;
-    font-optical-sizing: auto;
-    font-synthesis: none;
-    letter-spacing: -0.02em;
-  }
-
   .heading-hero__accent {
     color: var(--color-on-dark);
   }
@@ -5209,4 +5200,82 @@ body {
 
 .category-gates .project-tile__name {
   margin: 0;
+}
+
+/* ================= COIT STREET FEATURE ================= */
+.coit-feature {
+  background: var(--color-surface);
+  padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3rem, 6vw, 5rem);
+  scroll-margin-top: 6rem;
+}
+
+.home-gap {
+  position: relative;
+  z-index: 1;
+  height: clamp(2.75rem, 6vw, 4.5rem);
+  background: var(--color-canvas);
+}
+
+.coit-feature__layout {
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: center;
+}
+
+.coit-feature__hero,
+.coit-feature__still {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-surface-dark);
+}
+
+.coit-feature__hero {
+  aspect-ratio: 4 / 3;
+}
+
+.coit-feature__copy .heading-section {
+  margin: 0;
+}
+
+.coit-feature__place {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-soft);
+}
+
+.coit-feature__body p + p {
+  margin-top: 1rem;
+}
+
+.coit-feature__link {
+  margin-top: 1.35rem;
+}
+
+.coit-feature__stills {
+  display: grid;
+  gap: 0.75rem;
+  margin: clamp(1.25rem, 2.5vw, 1.75rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.coit-feature__still {
+  aspect-ratio: 4 / 3;
+}
+
+@media (min-width: 900px) {
+  .coit-feature__layout {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+  }
+
+  .coit-feature__hero {
+    aspect-ratio: 5 / 4;
+    min-height: 28rem;
+  }
+
+  .coit-feature__stills {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
