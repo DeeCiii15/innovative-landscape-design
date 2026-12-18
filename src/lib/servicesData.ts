@@ -692,13 +692,13 @@ export const services: ServiceDef[] = [
     headlineAccent: "the grass sleeps",
     intro:
       "Grass painting sprays a turf colorant on dormant centipede, Bermuda, and Zoysia so the lawn stays green through winter.",
-    body: "Grass painting colors dormant turf. It is the lawn painting people ask for when the grass has shut down for the winter. Around Florence, centipede, Bermuda, and Zoysia stop growing after the first hard frost and stay tan until they green up in spring. The grass is alive. We spray a turf colorant on the blades so the lawn looks green from the street, the parking lot, or the front door. Once it dries, rain leaves it in place.",
+    body: "Give your home or business a fresh, inviting look with our winter turf color enhancement. Our professional turf colorant gives dormant centipede, Bermuda, and Zoysia lawns an even, natural green appearance. Once dry, the color holds through rain, keeping your property looking its best during the colder months.",
     benefits:
-      "Rye overseeding holds the lawn back as it comes out of dormancy. The rye is still growing when centipede, Bermuda, or Zoysia is ready to wake up, and that competition slows the green-up. The winter color from rye is uneven, and the lawn has to be mowed and maintained all season while the permanent grass is dormant. Painting puts down an even coat, with no winter mowing schedule, and the lawn greens up in spring without a rye crop in the way.",
+      "Rye overseeding holds the lawn back as it comes out of dormancy. The rye is still growing when centipede, Bermuda, or Zoysia is ready to wake up, and that competition slows the green-up. The winter color from rye is uneven, and the lawn has to be mowed and maintained all season while the permanent grass is dormant. Painting puts down an even coat, so you can enjoy the winter color without the extra mowing, and the lawn greens up in spring without rye grass in the way.",
     sections: [
       {
         title: "Mow and clear first",
-        body: "The color sits on the leaf. We mow at the dormant height and clear leaves and debris so the spray hits grass and the surface is even.",
+        body: "We mow at the dormant height and clear leaves and debris so the spray hits grass and the surface is even.",
       },
       {
         title: "Weather and dry time",
