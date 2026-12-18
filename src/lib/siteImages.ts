@@ -47,6 +47,8 @@ export const siteImages = {
     lightingNight: `${SITE_IMAGES_PATH}/services/lighting-night.jpg`,
     irrigation: `${SITE_IMAGES_PATH}/services/irrigation.jpg`,
     design: `${SITE_IMAGES_PATH}/services/design-legend.jpg`,
+    grassPaintingHero: `${SITE_IMAGES_PATH}/services/grass-painting-cfa-hero.jpg`,
+    grassPaintingAbout: `${SITE_IMAGES_PATH}/services/grass-painting-panel.jpg`,
   },
   process: {
     prepare: `${SITE_IMAGES_PATH}/process/prepare.jpg`,

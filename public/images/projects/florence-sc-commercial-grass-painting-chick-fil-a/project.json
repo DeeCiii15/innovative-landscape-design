@@ -1,0 +1,18 @@
+{
+  "slug": "florence-sc-commercial-grass-painting-chick-fil-a",
+  "name": "Chick-fil-A Winter Lawn",
+  "propertyType": "commercial",
+  "businessName": "Chick-fil-A",
+  "city": "Florence",
+  "serviceSlugs": [
+    "grass-painting"
+  ],
+  "featuredServiceSlug": "grass-painting",
+  "cover": "01.jpg",
+  "serviceCovers": {
+    "grass-painting": "01.jpg"
+  },
+  "description": "The lawn in front of Chick-fil-A in Florence had gone dormant for the winter. We sprayed turf colorant on the entrance and the panels along the drive, including the grass by the neighboring stores. The photos show the line where the new green meets the dormant turf.",
+  "metaDescription": "Grass painting at Chick-fil-A in Florence. Dormant entrance turf was sprayed green for the winter.",
+  "story": "The grass in front of the restaurant and along the drive had gone dormant for the winter. We mowed and cleared it, then sprayed turf colorant across the entrance and the panels by the road, including the lawns in front of the neighboring stores. The photos from the day show the line where the new color meets the dormant grass. From the parking lot and the street, the entrance stays green until the permanent grass grows back in spring."
+}

@@ -455,7 +455,7 @@ export const services: ServiceDef[] = [
       },
       {
         title: "Lawn care services",
-        body: "Mowing, fertilization, cleanup, mulch, shrub trimming, and seasonal color can each be booked on their own.",
+        body: "Mowing, fertilization, cleanup, mulch, shrub trimming, seasonal color, and grass painting can each be booked on their own.",
       },
     ],
     bullets: [
@@ -654,6 +654,11 @@ export const services: ServiceDef[] = [
         body: "A lawn that has to be replaced, rather than treated, is sod installation and lawn replacement.",
       },
       {
+        title: "Grass painting",
+        body: "Winter color on dormant turf is grass painting. Feeding and weed control stay with turf care.",
+        href: "/services/grass-painting",
+      },
+      {
         title: "Total landscape maintenance",
         body: "Turf care can also sit inside one plan for the whole property.",
       },
@@ -673,6 +678,55 @@ export const services: ServiceDef[] = [
     galleryImageAlt: "A healthy striped lawn with planting beds and a crepe myrtle",
     icon: "lawn",
     highlights: [SERVICE_HIGHLIGHTS.eliteTurf],
+  },
+  {
+    slug: "grass-painting",
+    legacyId: "grass-painting",
+    name: "Grass Painting",
+    navLabel: "Grass Painting",
+    inNav: false,
+    family: "maintenance",
+    workCategory: "landscape-design",
+    eyebrow: "Dormant turf",
+    headline: "Green while",
+    headlineAccent: "the grass sleeps",
+    intro:
+      "Grass painting sprays a turf colorant on dormant centipede, Bermuda, and Zoysia so the lawn stays green through winter.",
+    body: "Grass painting colors dormant turf. It is the lawn painting people ask for when the grass has shut down for the winter. Around Florence, centipede, Bermuda, and Zoysia stop growing after the first hard frost and stay tan until they green up in spring. The grass is alive. We spray a turf colorant on the blades so the lawn looks green from the street, the parking lot, or the front door. Once it dries, rain leaves it in place.",
+    benefits:
+      "Rye overseeding holds the lawn back as it comes out of dormancy. The rye is still growing when centipede, Bermuda, or Zoysia is ready to wake up, and that competition slows the green-up. The winter color from rye is uneven, and the lawn has to be mowed and maintained all season while the permanent grass is dormant. Painting puts down an even coat, with no winter mowing schedule, and the lawn greens up in spring without a rye crop in the way.",
+    sections: [
+      {
+        title: "Mow and clear first",
+        body: "The color sits on the leaf. We mow at the dormant height and clear leaves and debris so the spray hits grass and the surface is even.",
+      },
+      {
+        title: "Weather and dry time",
+        body: "People and pets stay off the lawn until the color is dry, about an hour in fair weather. We schedule the visit with a dry window afterward. A frosted or very cold morning waits for another day.",
+      },
+      {
+        title: "How long it holds",
+        body: "Once it is dry, rain leaves the color in place. Wear and new growth take it off, so a dormant lawn stays unmowed after we paint. If the color thins, a second visit is usually about a month to six weeks later. In spring the new growth is mowed, the painted blades come off, and the lawn is green on its own.",
+      },
+    ],
+    bullets: [
+      "Mowed and cleared before the color goes on.",
+      "An even winter coat, without a season of mowing rye.",
+      "A follow-up when the color fades, then a normal spring green-up.",
+    ],
+    tagline: "Winter green for dormant lawns.",
+    ctaHeadline: "Want the lawn green through winter?",
+    ctaButton: "Request a free estimate",
+    metaTitle: "Grass Painting in Florence, SC | Innovative Landscape Design",
+    metaDescription:
+      "Grass painting in Florence, SC. Turf colorant on dormant centipede, Bermuda, and Zoysia for homes, businesses, churches, and HOAs.",
+    galleryImage: siteImages.services.grassPaintingHero,
+    galleryImageAlt: "Dormant tan turf being sprayed green in front of Chick-fil-A in Florence",
+    aboutImage: siteImages.services.grassPaintingAbout,
+    aboutImageAlt: "Painted green turf beside dormant grass in front of the Chick-fil-A sign in Florence",
+    heroImage: siteImages.services.grassPaintingHero,
+    heroImageAlt: "Dormant tan turf being sprayed green in front of Chick-fil-A in Florence",
+    icon: "lawn",
   },
   {
     slug: "mulch-and-pine-straw",
@@ -788,7 +842,7 @@ export const services: ServiceDef[] = [
       "Commercial landscape maintenance is scheduled lawn care for businesses, HOAs, and other managed sites: mow, edge, trim, and blow on a frequency the property can keep.",
     body: "Commercial landscape maintenance is commercial lawn maintenance for businesses, HOAs, and other managed sites. A property off I-20 is seen from the parking lot and from the interstate. We mow, edge, trim, and blow on a schedule built around access and that view, so the turf looks finished for customers, tenants, and the board.",
     benefits:
-      "A property that stays presentable between board meetings and business hours, without a homeowner mowing schedule forced onto a parking lot or an entrance. Bed care, seasonal cleanup, and color can be added as their own services when the site needs more than the lawn.",
+      "A property that stays presentable between board meetings and business hours, without a homeowner mowing schedule forced onto a parking lot or an entrance. Bed care, seasonal cleanup, grass painting, and color can be added as their own services when the site needs more than the lawn.",
     sections: [
       {
         title: "Mowing and edging",
@@ -801,6 +855,11 @@ export const services: ServiceDef[] = [
       {
         title: "A schedule the site can keep",
         body: "Frequency follows the season and the property: access, occupied hours, and how often the entrance has to look sharp.",
+      },
+      {
+        title: "Grass painting",
+        body: "Dormant turf at an entrance can be colored for winter, so the property is green between the first hard frost and spring green-up.",
+        href: "/services/grass-painting",
       },
       {
         title: "Commercial landscaping",

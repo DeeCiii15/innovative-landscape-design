@@ -100,6 +100,8 @@ function toTitleCase(value: string): string {
       const lower = word.toLowerCase();
       const edge = index === 0 || index === words.length - 1;
       if (!edge && TITLE_SMALL_WORDS.has(lower)) return lower;
+      // Keep a brand's own capitals, such as Chick-fil-A.
+      if (/[A-Z]/.test(word.slice(1))) return word;
       return lower.charAt(0).toUpperCase() + lower.slice(1);
     })
     .join(" ");
@@ -435,6 +437,10 @@ export function getProjectPageHero(item: WorkItem): { src: string; alt: string }
     "florence-sc-residential-landscape-brigadoone": {
       src: siteImages.brigadooneHero,
       alt: "A brick home at night with landscape lighting on the facade, entry, and front lawn in Brigadoone",
+    },
+    "florence-sc-commercial-grass-painting-chick-fil-a": {
+      src: siteImages.services.grassPaintingHero,
+      alt: "Dormant tan turf being sprayed green in front of Chick-fil-A in Florence",
     },
   };
 
