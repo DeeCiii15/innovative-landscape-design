@@ -98,17 +98,17 @@ export const categories: readonly CategoryDef[] = [
     name: "Lawn care services",
     heroTitle: "Lawn care",
     navLabel: "Lawn care services",
-    navBlurb: "Mowing, treatments, cleanup, mulch, and grass painting.",
+    navBlurb: "Mowing, treatments, cleanup, mulch, and turf color.",
     backLabel: "See other lawn care services",
     headline: "Care for",
     headlineAccent: "the lawn",
-    body: "Lawn care keeps the turf and the edges around it in shape: mowing, fertilization, weed control, grass painting for dormant turf, spring and fall cleanup, mulch, pine straw, shrub trimming, and seasonal color. Commercial lawn maintenance is its own page for businesses and HOAs. Most lawns here are centipede, Bermuda, or Zoysia, and they do not want the same height or the same feed.",
+    body: "Lawn care keeps the turf and the edges around it in shape: mowing, fertilization, weed control, turf color for dormant turf, spring and fall cleanup, mulch, pine straw, shrub trimming, and seasonal color. Commercial lawn maintenance is its own page for businesses and HOAs. Most lawns here are centipede, Bermuda, or Zoysia, and they do not want the same height or the same feed.",
     benefits:
-      "Centipede burns if you scalp it in July or push a heavy summer fertilizer. Bermuda can be cut shorter and wants more feed. Zoysia sits between them. We set the mowing and the treatments to the grass in that yard. When those lawns go dormant and turn tan, grass painting colors the blades until they grow again. Cleanup and mulch can sit alongside mowing, or stand on their own.",
+      "Centipede burns if you scalp it in July or push a heavy summer fertilizer. Bermuda can be cut shorter and wants more feed. Zoysia sits between them. We set the mowing and the treatments to the grass in that yard. When those lawns go dormant and turn tan, turf color goes on the blades until they grow again. Cleanup and mulch can sit alongside mowing, or stand on their own.",
     ctaHeadline: "Need a lawn care schedule?",
     metaTitle: "Lawn Care in Florence, SC | Innovative Landscape Design",
     metaDescription:
-      "Lawn care in Florence, SC: mowing, weed control, fertilization, grass painting, cleanup, mulch, and commercial lawn maintenance.",
+      "Lawn care in Florence, SC: mowing, weed control, fertilization, turf color, cleanup, mulch, and commercial lawn maintenance.",
     galleryImage: siteImages.coitLawnHero,
     galleryImageAlt: "A striped lawn with planting beds and a crepe myrtle",
     heroImage: siteImages.coitLawnAxis,
@@ -138,7 +138,7 @@ export const categories: readonly CategoryDef[] = [
         body: "Weed control and lawn fertilization between mows.",
       },
       {
-        slug: "grass-painting",
+        slug: "turf-color",
         body: "Turf colorant on dormant centipede, Bermuda, and Zoysia so the lawn stays green through winter.",
       },
       {

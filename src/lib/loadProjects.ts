@@ -438,7 +438,7 @@ export function getProjectPageHero(item: WorkItem): { src: string; alt: string }
       src: siteImages.brigadooneHero,
       alt: "A brick home at night with landscape lighting on the facade, entry, and front lawn in Brigadoone",
     },
-    "florence-sc-commercial-grass-painting-chick-fil-a": {
+    "florence-sc-commercial-turf-color-chick-fil-a": {
       src: siteImages.services.grassPaintingHero,
       alt: "Dormant tan turf being sprayed green in front of Chick-fil-A in Florence",
     },

@@ -455,7 +455,7 @@ export const services: ServiceDef[] = [
       },
       {
         title: "Lawn care services",
-        body: "Mowing, fertilization, cleanup, mulch, shrub trimming, seasonal color, and grass painting can each be booked on their own.",
+        body: "Mowing, fertilization, cleanup, mulch, shrub trimming, seasonal color, and turf color can each be booked on their own.",
       },
     ],
     bullets: [
@@ -654,9 +654,9 @@ export const services: ServiceDef[] = [
         body: "A lawn that has to be replaced, rather than treated, is sod installation and lawn replacement.",
       },
       {
-        title: "Grass painting",
-        body: "Winter color on dormant turf is grass painting. Feeding and weed control stay with turf care.",
-        href: "/services/grass-painting",
+        title: "Turf color",
+        body: "Turf color is the winter green on dormant turf. Feeding and weed control stay with turf care.",
+        href: "/services/turf-color",
       },
       {
         title: "Total landscape maintenance",
@@ -680,10 +680,10 @@ export const services: ServiceDef[] = [
     highlights: [SERVICE_HIGHLIGHTS.eliteTurf],
   },
   {
-    slug: "grass-painting",
-    legacyId: "grass-painting",
-    name: "Grass Painting",
-    navLabel: "Grass Painting",
+    slug: "turf-color",
+    legacyId: "turf-color",
+    name: "Turf Color",
+    navLabel: "Turf Color",
     inNav: false,
     family: "maintenance",
     workCategory: "landscape-design",
@@ -691,7 +691,7 @@ export const services: ServiceDef[] = [
     headline: "Green while",
     headlineAccent: "the grass sleeps",
     intro:
-      "Grass painting sprays a turf colorant on dormant centipede, Bermuda, and Zoysia so the lawn stays green through winter.",
+      "Turf color is a turf colorant sprayed on dormant centipede, Bermuda, and Zoysia so the lawn stays green through winter.",
     body: "Give your home or business a fresh, inviting look with our winter turf color enhancement. Our professional turf colorant gives dormant centipede, Bermuda, and Zoysia lawns an even, natural green appearance. Once dry, the color holds through rain, keeping your property looking its best during the colder months.",
     benefits:
       "Rye overseeding holds the lawn back as it comes out of dormancy. The rye is still growing when centipede, Bermuda, or Zoysia is ready to wake up, and that competition slows the green-up. The winter color from rye is uneven, and the lawn has to be mowed and maintained all season while the permanent grass is dormant. Painting puts down an even coat, so you can enjoy the winter color without the extra mowing, and the lawn greens up in spring without rye grass in the way.",
@@ -706,20 +706,20 @@ export const services: ServiceDef[] = [
       },
       {
         title: "How long it holds",
-        body: "Once it is dry, rain leaves the color in place. Wear and new growth take it off, so a dormant lawn stays unmowed after we paint. If the color thins, a second visit is usually about a month to six weeks later. In spring the new growth is mowed, the painted blades come off, and the lawn is green on its own.",
+        body: "Once it is dry, rain leaves the color in place. It should last until the grass comes out of dormancy. In spring the new growth is mowed, the colored blades come off, and the lawn is green on its own.",
       },
     ],
     bullets: [
       "Mowed and cleared before the color goes on.",
       "An even winter coat, without a season of mowing rye.",
-      "A follow-up when the color fades, then a normal spring green-up.",
+      "It should last until the grass comes out of dormancy.",
     ],
     tagline: "Winter green for dormant lawns.",
     ctaHeadline: "Want the lawn green through winter?",
     ctaButton: "Request a free estimate",
-    metaTitle: "Grass Painting in Florence, SC | Innovative Landscape Design",
+    metaTitle: "Turf Color in Florence, SC | Innovative Landscape Design",
     metaDescription:
-      "Grass painting in Florence, SC. Turf colorant on dormant centipede, Bermuda, and Zoysia for homes, businesses, churches, and HOAs.",
+      "Turf color in Florence, SC. Turf colorant on dormant centipede, Bermuda, and Zoysia for homes, businesses, churches, and HOAs.",
     galleryImage: siteImages.services.grassPaintingHero,
     galleryImageAlt: "Dormant tan turf being sprayed green in front of Chick-fil-A in Florence",
     aboutImage: siteImages.services.grassPaintingAbout,
@@ -842,7 +842,7 @@ export const services: ServiceDef[] = [
       "Commercial landscape maintenance is scheduled lawn care for businesses, HOAs, and other managed sites: mow, edge, trim, and blow on a frequency the property can keep.",
     body: "Commercial landscape maintenance is commercial lawn maintenance for businesses, HOAs, and other managed sites. A property off I-20 is seen from the parking lot and from the interstate. We mow, edge, trim, and blow on a schedule built around access and that view, so the turf looks finished for customers, tenants, and the board.",
     benefits:
-      "A property that stays presentable between board meetings and business hours, without a homeowner mowing schedule forced onto a parking lot or an entrance. Bed care, seasonal cleanup, grass painting, and color can be added as their own services when the site needs more than the lawn.",
+      "A property that stays presentable between board meetings and business hours, without a homeowner mowing schedule forced onto a parking lot or an entrance. Bed care, seasonal cleanup, turf color, and color can be added as their own services when the site needs more than the lawn.",
     sections: [
       {
         title: "Mowing and edging",
@@ -857,9 +857,9 @@ export const services: ServiceDef[] = [
         body: "Frequency follows the season and the property: access, occupied hours, and how often the entrance has to look sharp.",
       },
       {
-        title: "Grass painting",
+        title: "Turf color",
         body: "Dormant turf at an entrance can be colored for winter, so the property is green between the first hard frost and spring green-up.",
-        href: "/services/grass-painting",
+        href: "/services/turf-color",
       },
       {
         title: "Commercial landscaping",
